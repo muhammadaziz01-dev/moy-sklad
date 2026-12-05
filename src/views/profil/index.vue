@@ -2,7 +2,8 @@
 import Navbar from "@/components/header/index.vue";
 import AgentCard from "@/components/cards/agent/index.vue";
 import ChartAgents from "@/components/chart/chartAgent.vue";
-import {dataAgents} from "@/constants/agents/agent-list.js";
+import {dataAgentsSklad1} from "@/constants/agents/agentData-sklad1.js";
+// import {dataAgents} from "@/constants/agents/agent-list.js";
 import {ref , computed} from "vue"
 
 const propsDate = {
@@ -14,7 +15,7 @@ const propsDate = {
 const userId = ref(localStorage.getItem("userId") || "");
 
 const filterData = computed(() => {
-    return dataAgents.filter((el) => el?.id == userId.value)
+    return dataAgentsSklad1.filter((el) => el?.id == userId.value)
 })
 
 </script>

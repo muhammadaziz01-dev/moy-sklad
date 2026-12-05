@@ -19,7 +19,7 @@
           <div class="agent-card--info--property--empty"></div>
           <div class="agent-card--info--property--text">{{agent?.region}}</div>
         </li>
-        <li class="agent-card--info--property--item">
+        <!-- <li class="agent-card--info--property--item">
           <div class="agent-card--info--property--text">Объем продаж </div>
           <div class="agent-card--info--property--empty"></div>
           <div class="agent-card--info--property--text">{{agent?.monthlySales + " " + agent?.currency }}</div>
@@ -28,7 +28,7 @@
           <div class="agent-card--info--property--text">Собрано </div>
           <div class="agent-card--info--property--empty"></div>
           <div class="agent-card--info--property--text">{{agent?.monthlyCollected + " " + agent?.currency }}</div>
-        </li>
+        </li> -->
         <li class="agent-card--info--property--item">
           <div class="agent-card--info--property--text">Общая задолженность</div>
           <div class="agent-card--info--property--empty"></div>

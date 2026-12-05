@@ -86,6 +86,16 @@
         <img :src="AgentsImg" alt="agents icon" />
         <p>Агенты</p>
       </div>
+      
+      <div class="wrapper--menu--card" @click="pushRouter(`/analytic`)">
+        <img :src="ChartIcon" alt="truck icon" />
+        <p>Аналитика</p>
+      </div>
+
+      <div class="wrapper--menu--card" @click="pushRouter(`/zayafca`)">
+        <img :src="Zayafca" alt="truck icon" />
+        <p>Заявка</p>
+      </div>
 
       <div class="wrapper--menu--card" @click="pushRouter(`/profil`)">
         <img :src="Person" alt="agents icon" />

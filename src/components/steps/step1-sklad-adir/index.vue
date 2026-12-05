@@ -2,20 +2,20 @@
 <script setup>
 import { ref, computed } from "vue";
 import { useOrderStoreSklad2 } from "@/stores/useOrderStoreSklad2.js";
-import { dataAgents } from "@/constants/agents/agent-list.js";
+import { dataAgentsSkladAdir } from "@/constants/agents/agent-data-sklad-adir.js";
 
 
 const store = useOrderStoreSklad2();
 
 // Unikal regionlar
 const regions = computed(() => {
-  const all = dataAgents.map((c) => c.region).filter(Boolean);
+  const all = dataAgentsSkladAdir.map((c) => c.region).filter(Boolean);
   return ["all", ...new Set(all)];
 });
 
 const filteredClients = computed(() => {
-  if (store.selectedRegion === "all") return dataAgents;
-  return dataAgents.filter((c) => c.region === store.selectedRegion);
+  if (store.selectedRegion === "all") return dataAgentsSkladAdir;
+  return dataAgentsSkladAdir.filter((c) => c.region === store.selectedRegion);
 });
 
 function selectClient(client) {

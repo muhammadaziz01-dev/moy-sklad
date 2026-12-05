@@ -166,7 +166,7 @@
 import { ref, computed, watch, onMounted, onBeforeUnmount, nextTick } from "vue";
 import Chart from "chart.js/auto";
 // Yo'lni o'zingizning loyihangizdagi agents.js joyiga moslang
-import { MONTHS, MONTHS_SHORT, getVolume, getYears } from "@/constants/agents/test.js";
+import { MONTHS, MONTHS_SHORT, getVolume, getYears } from "@/constants/agents/agent-data-sklad-adir.js";
 
 const props = defineProps({
   agents: {

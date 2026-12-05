@@ -45,12 +45,12 @@
 
     <!-- Metrikalar -->
     <div class="metrics" style="grid-template-columns: repeat(2, minmax(0, 1fr))">
-      <div class="metric metric--danger">
-        <span class="metric__label">Расход</span>
+      <div class="metric metric--info">
+        <span class="metric__label">Выдача</span>
         <span class="metric__value"
           >{{ formatShort(totalOutcome) }}<small> сом</small></span
         >
-        <span class="metric__note">вышло со складов</span>
+        <span class="metric__note">выдано со складов</span>
       </div>
       <div class="metric metric--success">
         <span class="metric__label">Приход</span>
@@ -109,7 +109,7 @@
         </span>
         <span class="legend__item">
           <span class="legend__dot" :style="{ background: colorMap.outcome }"></span
-          >Расход
+          >Выдача
         </span>
       </div>
     </div>
@@ -128,7 +128,7 @@
 
           <div class="agent__stats">
             <span class="agent__sales" :style="{ color: colorMap.outcome }">
-              Расход {{ formatShort(r.outcome) }}
+              Выдача {{ formatShort(r.outcome) }}
             </span>
             <span class="agent__sales" :style="{ color: colorMap.income }">
               Приход {{ formatShort(r.income) }}
@@ -168,7 +168,12 @@
 import { ref, computed, watch, onMounted, onBeforeUnmount, nextTick } from "vue";
 import Chart from "chart.js/auto";
 // Yo'lni o'zingizning loyihangizga moslang
-import { MONTHS, MONTHS_SHORT, getVolume, getYears } from "@/constants/data/analitic/data-all-sklad.js";
+import {
+  MONTHS,
+  MONTHS_SHORT,
+  getVolume,
+  getYears,
+} from "@/constants/data/analitic/data-all-sklad.js";
 
 const props = defineProps({
   sklads: {
@@ -196,16 +201,16 @@ let trendChartInstance = null;
 const tabs = [
   { key: "all", label: "Все" },
   { key: "income", label: "Приход" },
-  { key: "outcome", label: "Расход" },
+  { key: "outcome", label: "Выдача" },
 ];
 
 const colorMap = {
-  income: "#1D9E75",
-  outcome: "#D85A30",
+  income: "#1D9E75", // yashil — kirim
+  outcome: "#2F6FE4", // ko'k — chiqim (berilgan tovar)
 };
 
 const legendAll = [
-  { key: "outcome", label: "Расход", color: colorMap.outcome },
+  { key: "outcome", label: "Выдача", color: colorMap.outcome },
   { key: "income", label: "Приход", color: colorMap.income },
 ];
 
@@ -419,7 +424,7 @@ const buildTrendChart = () => {
           borderWidth: 2,
         },
         {
-          label: "Расход",
+          label: "Выдача",
           data: monthlyTotals.value.outcome,
           borderColor: colorMap.outcome,
           backgroundColor: colorMap.outcome,
@@ -532,8 +537,8 @@ onBeforeUnmount(() => {
   --accent-soft: #e8f0fe;
   --success-bg: #e8f8f0;
   --success-fg: #0d7a58;
-  --danger-bg: #fff0ea;
-  --danger-fg: #b3431e;
+  --info-bg: #e8f0fe;
+  --info-fg: #1f4fb0;
   --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.06);
   --shadow-md: 0 1px 2px rgba(16, 24, 40, 0.05), 0 6px 18px rgba(16, 24, 40, 0.06);
 
@@ -601,7 +606,7 @@ onBeforeUnmount(() => {
 }
 .tabs {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 3px;
   margin-bottom: 12px;
 }
@@ -752,13 +757,13 @@ onBeforeUnmount(() => {
 .metric--success .metric__note {
   color: var(--success-fg);
 }
-.metric--danger {
-  background: var(--danger-bg);
+.metric--info {
+  background: var(--info-bg);
   box-shadow: none;
 }
-.metric--danger .metric__value,
-.metric--danger .metric__note {
-  color: var(--danger-fg);
+.metric--info .metric__value,
+.metric--info .metric__note {
+  color: var(--info-fg);
 }
 
 /* Kartalar */
