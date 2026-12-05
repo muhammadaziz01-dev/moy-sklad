@@ -118,14 +118,14 @@ import traynikNk11087 from "@/assets/productImgs/rtp/traynikNk11087.webp"
 import traynikNk16011087 from "@/assets/productImgs/rtp/traynik16011087.webp"
 
 
-// RTP praduct data
+// RTP praduct data adir 
 export const dataRTPAdir = [
 
   // ═══════════════════════════════════════════════════════════
   // 1. trubaPPR — Трубы PPR (PN20 и PN25 GF)
   // ═══════════════════════════════════════════════════════════
   {
-    id: 1,
+    id: "Труба PPR 20х3,4 (PN 20) 4м белый RTP",
     img: trubaPPRPN20,
     name: "Труба PPR 20х3,4 (PN 20) 4м белый RTP",
     brand: "RTP",
@@ -139,7 +139,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 2,
+    id: "Труба PPR 25x4,2 (PN 20) 4м белый RTP",
     img: trubaPPRPN20,
     name: "Труба PPR 25x4,2 (PN 20) 4м белый RTP",
     brand: "RTP",
@@ -153,7 +153,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 3,
+    id: "Труба PPR 32x5,4 (PN 20) 4м белый RTP",
     img: trubaPPRPN20,
     name: "Труба PPR 32x5,4 (PN 20) 4м белый RTP",
     brand: "RTP",
@@ -167,7 +167,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 4,
+    id: "Труба PPR 40х6,7 (PN 20) 4м белый RTP",
     img: trubaPPRPN20,
     name: "Труба PPR 40х6,7 (PN 20) 4м белый RTP",
     brand: "RTP",
@@ -195,7 +195,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 5,
+    id: "Труба PPR 63x10,5 (PN 20) 4м белый RTP",
     img: trubaPPRPN20,
     name: "Труба PPR 63x10,5 (PN 20) 4м белый RTP",
     brand: "RTP",
@@ -209,7 +209,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 6,
+    id: "Труба PPR GF\\PPR 20x3,4 (PN 25) 4м белый RTP",
     img: trubaRtp,
     name: "Труба PPR GF\\PPR 20x3,4 (PN 25) 4м белый RTP",
     brand: "RTP",
@@ -223,7 +223,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 7787878,
+    id: "Труба PPR GF\\PPR 25x4,2 (PN 25) 4м белый RTP",
     img: trubaRtp,
     name: "Труба PPR GF\\PPR 25x4,2 (PN 25) 4м белый RTP",
     brand: "RTP",
@@ -279,7 +279,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 10,
+    id: "Труба PPR GF\\PPR 63x10,5 (PN 25) 4м белый RTP",
     img: trubaRtp,
     name: "Труба PPR GF\\PPR 63x10,5 (PN 25) 4м белый RTP",
     brand: "RTP",
@@ -312,7 +312,7 @@ export const dataRTPAdir = [
   // 2. muftaPPR — Муфта соединительная + Муфта переходная
   // ═══════════════════════════════════════════════════════════
   {
-    id: 11,
+    id: "Муфта соединительная PPR 20ф PN25 белый RTP",
     img: muftaPPR,
     name: "Муфта соединительная PPR 20ф PN25 белый RTP",
     brand: "RTP",
@@ -326,7 +326,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 12,
+    id: "Муфта соединительная PPR 25ф PN25 белый RTP",
     img: muftaPPR,
     name: "Муфта соединительная PPR 25ф PN25 белый RTP",
     brand: "RTP",
@@ -399,7 +399,7 @@ export const dataRTPAdir = [
 
   // Муфта переходная PPR ВР\\НР 
   {
-    id: 17,
+    id: "Муфта переходная PPR ВР\\НР 25\\20 PN25 белый RTP",
     img: muftaPPRVrNr,
     name: "Муфта переходная PPR ВР\\НР 25\\20 PN25 белый RTP",
     brand: "RTP",
@@ -413,7 +413,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 18,
+    id: "Муфта переходная PPR ВР\\НР 32\\20 PN25 белый RTP",
     img: muftaPPRVrNr,
     name: "Муфта переходная PPR ВР\\НР 32\\20 PN25 белый RTP",
     brand: "RTP",
@@ -427,7 +427,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 19,
+    id: "Муфта переходная PPR ВР\\НР 32\\25 PN25 белый RTP",
     img: muftaPPRVrNr,
     name: "Муфта переходная PPR ВР\\НР 32\\25 PN25 белый RTP",
     brand: "RTP",
@@ -441,7 +441,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 20,
+    id: "Муфта переходная PPR ВР\\НР 40\\20 PN25 белый RTP",
     img: muftaPPRVrNr,
     name: "Муфта переходная PPR ВР\\НР 40\\20 PN25 белый RTP",
     brand: "RTP",
@@ -455,7 +455,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 21,
+    id: "Муфта переходная PPR ВР\\НР 40\\25 PN25 белый RTP",
     img: muftaPPRVrNr,
     name: "Муфта переходная PPR ВР\\НР 40\\25 PN25 белый RTP",
     brand: "RTP",
@@ -469,7 +469,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 22,
+    id: "Муфта переходная PPR ВР\\НР 40\\32 PN25 белый RTP",
     img: muftaPPRVrNr,
     name: "Муфта переходная PPR ВР\\НР 40\\32 PN25 белый RTP",
     brand: "RTP",
@@ -486,7 +486,7 @@ export const dataRTPAdir = [
   //  Муфта переходная PPR ВР\\ВР
 
   {
-    id: 23,
+    id: "Муфта переходная PPR ВР\\ВР 25\\20 PN25 белый RTP",
     img: muftaPPRVrVr,
     name: "Муфта переходная PPR ВР\\ВР 25\\20 PN25 белый RTP",
     brand: "RTP",
@@ -500,7 +500,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 24,
+    id: "Муфта переходная PPR ВР\\ВР 32\\20 PN25 белый RTP",
     img: muftaPPRVrVr,
     name: "Муфта переходная PPR ВР\\ВР 32\\20 PN25 белый RTP",
     brand: "RTP",
@@ -514,7 +514,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 25,
+    id: "Муфта переходная PPR ВР\\ВР 32\\25 PN25 белый RTP",
     img: muftaPPRVrVr,
     name: "Муфта переходная PPR ВР\\ВР 32\\25 PN25 белый RTP",
     brand: "RTP",
@@ -528,7 +528,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 26,
+    id: "Муфта переходная PPR ВР\\ВР 40\\32 PN25 белый RTP",
     img: muftaPPRVrVr,
     name: "Муфта переходная PPR ВР\\ВР 40\\32 PN25 белый RTP",
     brand: "RTP",
@@ -546,7 +546,7 @@ export const dataRTPAdir = [
   // 3. ugolnikPPR — Угольник 45° + 90°
   // ═══════════════════════════════════════════════════════════
   {
-    id: 27,
+    id: "Угольник PPR 45° 20ф PN25 белый RTP",
     img: ugolRTP45,
     name: "Угольник PPR 45° 20ф PN25 белый RTP",
     brand: "RTP",
@@ -560,7 +560,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 28,
+    id: "Угольник PPR 45° 25ф PN25 белый RTP",
     img: ugolRTP45,
     name: "Угольник PPR 45° 25ф PN25 белый RTP",
     brand: "RTP",
@@ -574,7 +574,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 29,
+    id: "Угольник PPR 45° 32ф PN25 белый RTP",
     img: ugolRTP45,
     name: "Угольник PPR 45° 32ф PN25 белый RTP",
     brand: "RTP",
@@ -588,7 +588,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 30,
+    id: "Угольник PPR 45° 40ф PN25 белый RTP",
     img: ugolRTP45,
     name: "Угольник PPR 45° 40ф PN25 белый RTP",
     brand: "RTP",
@@ -629,7 +629,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 33,
+    id: "Угольник PPR 90° 20ф PN25 белый RTP",
     img: ugolRTP90,
     name: "Угольник PPR 90° 20ф PN25 белый RTP",
     brand: "RTP",
@@ -643,7 +643,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 34,
+    id: "Угольник PPR 90° 25ф PN25 белый RTP",
     img: ugolRTP90,
     name: "Угольник PPR 90° 25ф PN25 белый RTP",
     brand: "RTP",
@@ -657,7 +657,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 35,
+    id: "Угольник PPR 90° 32ф PN25 белый RTP",
     img: ugolRTP90,
     name: "Угольник PPR 90° 32ф PN25 белый RTP",
     brand: "RTP",
@@ -671,7 +671,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 36,
+    id: "Угольник PPR 90° 40ф PN25 белый RTP",
     img: ugolRTP90,
     name: "Угольник PPR 90° 40ф PN25 белый RTP",
     brand: "RTP",
@@ -685,7 +685,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 37,
+    id: "Угольник PPR 90° 50ф PN25 белый RTP",
     img: ugolRTP90,
     name: "Угольник PPR 90° 50ф PN25 белый RTP",
     brand: "RTP",
@@ -699,7 +699,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 38,
+    id: "Угольник PPR 90° 63ф PN25 белый RTP",
     img: ugolRTP90,
     name: "Угольник PPR 90° 63ф PN25 белый RTP",
     brand: "RTP",
@@ -717,7 +717,7 @@ export const dataRTPAdir = [
   // 4. troynikPPR — Тройник + Тройник переходной
   // ═══════════════════════════════════════════════════════════
   {
-    id: 39,
+    id: "Тройник PPR 20ф PN25 белый RTP",
     img: traynikPPR,
     name: "Тройник PPR 20ф PN25 белый RTP",
     brand: "RTP",
@@ -731,7 +731,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 40,
+    id: "Тройник PPR 25ф PN25 белый RTP",
     img: traynikPPR,
     name: "Тройник PPR 25ф PN25 белый RTP",
     brand: "RTP",
@@ -745,7 +745,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 41,
+    id: "Тройник PPR 32ф PN25 белый RTP",
     img: traynikPPR,
     name: "Тройник PPR 32ф PN25 белый RTP",
     brand: "RTP",
@@ -759,7 +759,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 42,
+    id: "Тройник PPR 40ф PN25 белый RTP",
     img: traynikPPR,
     name: "Тройник PPR 40ф PN25 белый RTP",
     brand: "RTP",
@@ -773,7 +773,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 43,
+    id: "Тройник PPR 50ф PN25 белый RTP",
     img: traynikPPR,
     name: "Тройник PPR 50ф PN25 белый RTP",
     brand: "RTP",
@@ -787,7 +787,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 44,
+    id: "Тройник PPR 63ф PN25 белый RTP",
     img: traynikPPR,
     name: "Тройник PPR 63ф PN25 белый RTP",
     brand: "RTP",
@@ -803,7 +803,7 @@ export const dataRTPAdir = [
  
   // traynok ppr rtp perehadniy
   {
-    id: 45,
+    id: "Тройник переходной PPR 25\\20\\25ф PN25 белый RTP",
     img: traynikPPRPr,
     name: "Тройник переходной PPR 25\\20\\25ф PN25 белый RTP",
     brand: "RTP",
@@ -817,7 +817,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 46,
+    id: "Тройник переходной PPR 32\\20\\32ф PN25 белый RTP",
     img: traynikPPRPr,
     name: "Тройник переходной PPR 32\\20\\32ф PN25 белый RTP",
     brand: "RTP",
@@ -831,7 +831,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 47,
+    id: "Тройник переходной PPR 32\\25\\32ф PN25 белый RTP",
     img: traynikPPRPr,
     name: "Тройник переходной PPR 32\\25\\32ф PN25 белый RTP",
     brand: "RTP",
@@ -845,7 +845,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 48,
+    id: "Тройник переходной PPR 40\\20\\40ф PN25 белый RTP",
     img: traynikPPRPr,
     name: "Тройник переходной PPR 40\\20\\40ф PN25 белый RTP",
     brand: "RTP",
@@ -859,7 +859,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 49,
+    id: "Тройник переходной PPR 40\\25\\40ф PN25 белый RTP",
     img: traynikPPRPr,
     name: "Тройник переходной PPR 40\\25\\40ф PN25 белый RTP",
     brand: "RTP",
@@ -873,7 +873,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 50,
+    id: "Тройник переходной PPR 40\\32\\40ф PN25 белый RTP",
     img: traynikPPRPr,
     name: "Тройник переходной PPR 40\\32\\40ф PN25 белый RTP",
     brand: "RTP",
@@ -889,7 +889,7 @@ export const dataRTPAdir = [
 
   // traynik ppr rtp rezba
   {
-    id: 51,
+    id: "Тройник комбинированный с В\\Р 20х1\\2 PN25 белый RTP",
     img: traynikPPRVr,
     name: "Тройник комбинированный с В\\Р 20х1\\2 PN25 белый RTP",
     brand: "RTP",
@@ -903,7 +903,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 52,
+    id: "Тройник комбинированный с В\\Р 25х1\\2 PN25 белый RTP",
     img: traynikPPRVr,
     name: "Тройник комбинированный с В\\Р 25х1\\2 PN25 белый RTP",
     brand: "RTP",
@@ -917,7 +917,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 53,
+    id: "Тройник комбинированный с В\\Р 32х1\\2 PN25 белый RTP",
     img: traynikPPRVr,
     name: "Тройник комбинированный с В\\Р 32х1\\2 PN25 белый RTP",
     brand: "RTP",
@@ -931,7 +931,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 54,
+    id: "Тройник комбинированный с В\\Р 25х3\\4 PN25 белый RTP",
     img: traynikPPRVr,
     name: "Тройник комбинированный с В\\Р 25х3\\4 PN25 белый RTP",
     brand: "RTP",
@@ -945,7 +945,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 55,
+    id: "Тройник комбинированный с Н\\Р 20х1\\2 PN25 белый RTP",
     img: traynikPPRNr,
     name: "Тройник комбинированный с Н\\Р 20х1\\2 PN25 белый RTP",
     brand: "RTP",
@@ -959,7 +959,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 56,
+    id: "Тройник комбинированный с Н\\Р 25х1\\2 PN25 белый RTP",
     img: traynikPPRNr,
     name: "Тройник комбинированный с Н\\Р 25х1\\2 PN25 белый RTP",
     brand: "RTP",
@@ -973,7 +973,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 57,
+    id: "Тройник комбинированный с Н\\Р 25х3\\4 PN25 белый RTP",
     img: traynikPPRNr,
     name: "Тройник комбинированный с Н\\Р 25х3\\4 PN25 белый RTP",
     brand: "RTP",
@@ -987,7 +987,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 58,
+    id: "Тройник комбинированный с Н\\Р 32х1\\2 PN25 белый RTP",
     img: traynikPPRNr,
     name: "Тройник комбинированный с Н\\Р 32х1\\2 PN25 белый RTP",
     brand: "RTP",
@@ -1005,7 +1005,7 @@ export const dataRTPAdir = [
   // 6. kranPPR — Краны шаровые + Вентили 
   // ═══════════════════════════════════════════════════════════
   {
-    id: 59,
+    id: "Кран шаровой СТпрох PPR 20ф PN25 белый RTP",
     img: kranPPR,
     name: "Кран шаровой СТпрох PPR 20ф PN25 белый RTP",
     brand: "RTP",
@@ -1019,7 +1019,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 60,
+    id: "Кран шаровой ПЛпрох PPR 20ф PN25 белый RTP",
     img: kranPPR,
     name: "Кран шаровой ПЛпрох PPR 20ф PN25 белый RTP",
     brand: "RTP",
@@ -1033,7 +1033,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 61,
+    id: "Кран шаровой СТпрох PPR 25ф PN25 белый RTP",
     img: kranPPR,
     name: "Кран шаровой СТпрох PPR 25ф PN25 белый RTP",
     brand: "RTP",
@@ -1047,7 +1047,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 62,
+    id: "Кран шаровой ПЛпрох PPR 25ф PN25 белый RTP",
     img: kranPPR,
     name: "Кран шаровой ПЛпрох PPR 25ф PN25 белый RTP",
     brand: "RTP",
@@ -1061,7 +1061,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 63,
+    id: "Кран шаровой СТпрох PPR 32ф PN25 белый RTP",
     img: kranPPR,
     name: "Кран шаровой СТпрох PPR 32ф PN25 белый RTP",
     brand: "RTP",
@@ -1075,7 +1075,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 64,
+    id: "Кран шаровой ПЛпрох PPR 32ф PN25 белый RTP",
     img: kranPPR,
     name: "Кран шаровой ПЛпрох PPR 32ф PN25 белый RTP",
     brand: "RTP",
@@ -1089,7 +1089,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 65,
+    id: "Кран шаровой СТпрох PPR 40ф PN25 белый RTP",
     img: kranPPR,
     name: "Кран шаровой СТпрох PPR 40ф PN25 белый RTP",
     brand: "RTP",
@@ -1103,7 +1103,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 66,
+    id: "Кран шаровой СТпрох PPR 50ф PN25 белый RTP",
     img: kranPPR,
     name: "Кран шаровой СТпрох PPR 50ф PN25 белый RTP",
     brand: "RTP",
@@ -1117,7 +1117,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 67,
+    id: "Кран шаровой СТпрох PPR 63ф PN25 белый RTP",
     img: kranPPR,
     name: "Кран шаровой СТпрох PPR 63ф PN25 белый RTP",
     brand: "RTP",
@@ -1132,7 +1132,7 @@ export const dataRTPAdir = [
   },
 
   {
-    id: 68,
+    id: "Кран шаровой для радиатора PPR прямой 20х1\\2ф PN25 белый RTP",
     img: kranPPRRdPr,
     name: "Кран шаровой для радиатора PPR прямой 20х1\\2ф PN25 белый RTP",
     brand: "RTP",
@@ -1146,7 +1146,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 69,
+    id: "Кран шаровой для радиатора PPR угловой 20х1\\2ф PN25 белый RTP",
     img: kranPPRRdUg,
     name: "Кран шаровой для радиатора PPR угловой 20х1\\2ф PN25 белый RTP",
     brand: "RTP",
@@ -1160,7 +1160,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 70,
+    id: "Кран шаровой для радиатора PPR прямой 25х3\\4ф PN25 белый RTP",
     img: kranPPRRdPr,
     name: "Кран шаровой для радиатора PPR прямой 25х3\\4ф PN25 белый RTP",
     brand: "RTP",
@@ -1174,7 +1174,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 71,
+    id: "Кран шаровой для радиатора PPR угловой 25х3\\4ф PN25 белый RTP",
     img: kranPPRRdUg,
     name: "Кран шаровой для радиатора PPR угловой 25х3\\4ф PN25 белый RTP",
     brand: "RTP",
@@ -1189,7 +1189,7 @@ export const dataRTPAdir = [
   },
   
   {
-    id: 72,
+    id: "Вентиль 90° в сборе ВН\\ВН PPR 20ф PN25 белый RTP",
     img: vintelPPR,
     name: "Вентиль 90° в сборе ВН\\ВН PPR 20ф PN25 белый RTP",
     brand: "RTP",
@@ -1197,14 +1197,13 @@ export const dataRTPAdir = [
     price: 350,
     unit: "шт",
     category: "kranPPR",
-    category: "kranPPR",
     categoryName: "Кран ППР",
     allResidual: 1000,
     residualValue: "",
     isActive: true,
   },
   {
-    id: 73,
+    id: "Вентиль 90° в сборе ВН\\ВН PPR 25ф PN25 белый RTP",
     img: vintelPPR,
     name: "Вентиль 90° в сборе ВН\\ВН PPR 25ф PN25 белый RTP",
     brand: "RTP",
@@ -1212,14 +1211,13 @@ export const dataRTPAdir = [
     price: 380,
     unit: "шт",
     category: "kranPPR",
-    category: "kranPPR",
     categoryName: "Кран ППР",
     allResidual: 325,
     residualValue: "",
     isActive: true,
   },
   {
-    id: 74,
+    id: "Вентиль 90° в сборе ВН\\ВН PPR 32ф PN25 белый RTP",
     img: vintelPPR,
     name: "Вентиль 90° в сборе ВН\\ВН PPR 32ф PN25 белый RTP",
     brand: "RTP",
@@ -1237,7 +1235,7 @@ export const dataRTPAdir = [
   // 7. muftaKombPPR — Муфта комбинированная + Американка
   // ═══════════════════════════════════════════════════════════
   {
-    id: 75,
+    id: "Муфта комбинированная с В\\Р PPR 20х1\\2ф PN25 белый RTP",
     img: muftaPPRKbVr,
     name: "Муфта комбинированная с В\\Р PPR 20х1\\2ф PN25 белый RTP",
     brand: "RTP",
@@ -1251,7 +1249,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 76,
+    id: "Муфта комбинированная с В\\Р PPR 20х3\\4ф PN25 белый RTP",
     img: muftaPPRKbVr,
     name: "Муфта комбинированная с В\\Р PPR 20х3\\4ф PN25 белый RTP",
     brand: "RTP",
@@ -1265,7 +1263,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 77,
+    id: "Муфта комбинированная с Н\\Р PPR 20х1\\2ф PN25 белый RTP",
     img: muftaPPRKbNr,
     name: "Муфта комбинированная с Н\\Р PPR 20х1\\2ф PN25 белый RTP",
     brand: "RTP",
@@ -1279,7 +1277,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 78,
+    id: "Муфта комбинированная с Н\\Р PPR 20х3\\4ф PN25 белый RTP",
     img: muftaPPRKbNr,
     name: "Муфта комбинированная с Н\\Р PPR 20х3\\4ф PN25 белый RTP",
     brand: "RTP",
@@ -1292,7 +1290,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 79,
+    id: "Муфта комбинированная с В\\Р PPR 25х3\\4ф PN25 белый RTP",
     img: muftaPPRKbVr,
     name: "Муфта комбинированная с В\\Р PPR 25х3\\4ф PN25 белый RTP",
     brand: "RTP",
@@ -1306,7 +1304,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 80,
+    id: "Муфта комбинированная с Н\\Р PPR 25х3\\4ф PN25 белый RTP",
     img: muftaPPRKbNr,
     name: "Муфта комбинированная с Н\\Р PPR 25х3\\4ф PN25 белый RTP",
     brand: "RTP",
@@ -1320,7 +1318,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 81,
+    id: "Муфта комбинированная с В\\Р PPR 32х1ф PN25 белый RTP",
     img: muftaPPRKbVr,
     name: "Муфта комбинированная с В\\Р PPR 32х1ф PN25 белый RTP",
     brand: "RTP",
@@ -1334,7 +1332,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 82,
+    id: "Муфта комбинированная с Н\\Р PPR 32х1ф PN25 белый RTP",
     img: muftaPPRKbNr,
     name: "Муфта комбинированная с Н\\Р PPR 32х1ф PN25 белый RTP",
     brand: "RTP",
@@ -1362,7 +1360,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 83,
+    id: "Муфта комбинированная с В\\Р PPR 40х1 1\\4ф PN25 белый RTP",
     img: muftaPPRKbVr,
     name: "Муфта комбинированная с В\\Р PPR 40х1 1\\4ф PN25 белый RTP",
     brand: "RTP",
@@ -1376,7 +1374,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 84,
+    id: "Муфта комбинированная с Н\\Р PPR 40х1 1\\4ф PN25 белый RTP",
     img: muftaPPRKbNr,
     name: "Муфта комбинированная с Н\\Р PPR 40х1 1\\4ф PN25 белый RTP",
     brand: "RTP",
@@ -1390,7 +1388,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 85,
+    id: "Муфта комбинированная с В\\Р PPR 50х1 1\\2ф PN25 белый RTP",
     img: muftaPPRKbVr,
     name: "Муфта комбинированная с В\\Р PPR 50х1 1\\2ф PN25 белый RTP",
     brand: "RTP",
@@ -1404,7 +1402,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 86,
+    id: "Муфта комбинированная с Н\\Р PPR 50х1 1\\2ф PN25 белый RTP",
     img: muftaPPRKbNr,
     name: "Муфта комбинированная с Н\\Р PPR 50х1 1\\2ф PN25 белый RTP",
     brand: "RTP",
@@ -1420,7 +1418,7 @@ export const dataRTPAdir = [
   // razyom ppr rtp
 
   {
-    id: 87,
+    id: "Муфта комбинированная разъемная (американка) с В\\Р PPR 20х1\\2 PN25 белый RTP",
     img: muftaPPRAmrVr,
     name: "Муфта комбинированная разъемная (американка) с В\\Р PPR 20х1\\2 PN25 белый RTP",
     brand: "RTP",
@@ -1434,7 +1432,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 88,
+    id: "Муфта комбинированная разъемная (американка) с Н\\Р PPR 20х1\\2 PN25 белый RTP",
     img: muftaPPRAmrNr,
     name: "Муфта комбинированная разъемная (американка) с Н\\Р PPR 20х1\\2 PN25 белый RTP",
     brand: "RTP",
@@ -1448,7 +1446,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 89,
+    id: "Муфта комбинированная разъемная (американка) с В\\Р PPR 20х3\\4 PN25 белый RTP",
     img: muftaPPRAmrVr,
     name: "Муфта комбинированная разъемная (американка) с В\\Р PPR 20х3\\4 PN25 белый RTP",
     brand: "RTP",
@@ -1462,7 +1460,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 90,
+    id: "Муфта комбинированная разъемная (американка) с Н\\Р PPR 20х3\\4 PN25 белый RTP",
     img: muftaPPRAmrNr,
     name: "Муфта комбинированная разъемная (американка) с Н\\Р PPR 20х3\\4 PN25 белый RTP",
     brand: "RTP",
@@ -1476,7 +1474,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 91,
+    id: "Муфта комбинированная разъемная (американка) с Н\\Р PPR 20х1 PN25 белый RTP",
     img: muftaPPRAmrNr,
     name: "Муфта комбинированная разъемная (американка) с Н\\Р PPR 20х1 PN25 белый RTP",
     brand: "RTP",
@@ -1490,7 +1488,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 92,
+    id: "Муфта комбинированная разъемная (американка) с В\\Р PPR 25х3\\4 PN25 белый RTP",
     img: muftaPPRAmrVr,
     name: "Муфта комбинированная разъемная (американка) с В\\Р PPR 25х3\\4 PN25 белый RTP",
     brand: "RTP",
@@ -1504,7 +1502,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 93,
+    id: "Муфта комбинированная разъемная (американка) с Н\\Р PPR 25х3\\4 PN25 белый RTP",
     img: muftaPPRAmrNr,
     name: "Муфта комбинированная разъемная (американка) с Н\\Р PPR 25х3\\4 PN25 белый RTP",
     brand: "RTP",
@@ -1518,7 +1516,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 94,
+    id: "Муфта комбинированная разъемная (американка) с Н\\Р PPR 25х1 PN25 белый RTP",
     img: muftaPPRAmrNr,
     name: "Муфта комбинированная разъемная (американка) с Н\\Р PPR 25х1 PN25 белый RTP",
     brand: "RTP",
@@ -1532,7 +1530,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 95,
+    id: "Муфта комбинированная разъемная (американка) с В\\Р PPR 32х1 PN25 белый RTP",
     img: muftaPPRAmrVr,
     name: "Муфта комбинированная разъемная (американка) с В\\Р PPR 32х1 PN25 белый RTP",
     brand: "RTP",
@@ -1546,7 +1544,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 96,
+    id: "Муфта комбинированная разъемная (американка) с Н\\Р PPR 32х1 PN25 белый RTP",
     img: muftaPPRAmrNr,
     name: "Муфта комбинированная разъемная (американка) с Н\\Р PPR 32х1 PN25 белый RTP",
     brand: "RTP",
@@ -1560,7 +1558,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 97,
+    id: "Муфта комбинированная разъемная (американка) с В\\Р PPR 40х1 1\\4 PN25 белый RTP",
     img: muftaPPRAmrVr,
     name: "Муфта комбинированная разъемная (американка) с В\\Р PPR 40х1 1\\4 PN25 белый RTP",
     brand: "RTP",
@@ -1574,7 +1572,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 98,
+    id: "Муфта комбинированная разъемная (американка) с Н\\Р PPR 40х1 1\\4 PN25 белый RTP",
     img: muftaPPRAmrNr,
     name: "Муфта комбинированная разъемная (американка) с Н\\Р PPR 40х1 1\\4 PN25 белый RTP",
     brand: "RTP",
@@ -1588,7 +1586,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 99,
+    id: "Муфта комбинированная разъемная (американка) с В\\Р PPR 50х1 1\\2 PN25 белый RTP",
     img: muftaPPRAmrVr,
     name: "Муфта комбинированная разъемная (американка) с В\\Р PPR 50х1 1\\2 PN25 белый RTP",
     brand: "RTP",
@@ -1602,7 +1600,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 100,
+    id: "Муфта комбинированная разъемная (американка) с Н\\Р PPR 50х1 1\\2 PN25 белый RTP",
     img: muftaPPRAmrNr,
     name: "Муфта комбинированная разъемная (американка) с Н\\Р PPR 50х1 1\\2 PN25 белый RTP",
     brand: "RTP",
@@ -1620,7 +1618,7 @@ export const dataRTPAdir = [
   // 8. ugolKrepPPR — Угол ком п\смес + Угольник с креплением
   // ═══════════════════════════════════════════════════════════
   {
-    id: 101,
+    id: "Угольник с креплением PPR В\\Р 20х1\\2 PN25 белый RTP",
     img: ugolVrRTP,
     name: "Угольник с креплением PPR В\\Р 20х1\\2 PN25 белый RTP",
     brand: "RTP",
@@ -1634,7 +1632,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 102,
+    id: "Угольник с креплением PPR Н\\Р 20х1\\2 PN25 белый RTP",
     img: ugolNrRTP,
     name: "Угольник с креплением PPR Н\\Р 20х1\\2 PN25 белый RTP",
     brand: "RTP",
@@ -1662,7 +1660,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 103,
+    id: "Угольник с креплением PPR В\\Р 25х1\\2 PN25 белый RTP",
     img: ugolVrRTP,
     name: "Угольник с креплением PPR В\\Р 25х1\\2 PN25 белый RTP",
     brand: "RTP",
@@ -1676,7 +1674,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 104,
+    id: "Угольник с креплением PPR Н\\Р 25х1\\2 PN25 белый RTP",
     img: ugolNrRTP,
     name: "Угольник с креплением PPR Н\\Р 25х1\\2 PN25 белый RTP",
     brand: "RTP",
@@ -1690,7 +1688,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 105,
+    id: "Угол ком п\\смес PPR В\\Р 20х1\\2 PN25 белый RTP",
     img: shablonVr,
     name: "Угол ком п\\смес PPR В\\Р 20х1\\2 PN25 белый RTP",
     brand: "RTP",
@@ -1704,7 +1702,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 106,
+    id: "Угол ком п\\смес PPR Н\\Р 20х3\\4 PN25 белый RTP",
     img: shablonNr,
     name: "Угол ком п\\смес PPR Н\\Р 20х3\\4 PN25 белый RTP",
     brand: "RTP",
@@ -1718,7 +1716,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 107,
+    id: "Угол ком п\\смес PPR Н\\Р 20х1\\2 PN25 белый RTP",
     img: shablonNr,
     name: "Угол ком п\\смес PPR Н\\Р 20х1\\2 PN25 белый RTP",
     brand: "RTP",
@@ -1732,7 +1730,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 108,
+    id: "Угол ком п\\смес PPR Н\\Р 25х1\\2 PN25 белый RTP",
     img: shablonNr,
     name: "Угол ком п\\смес PPR Н\\Р 25х1\\2 PN25 белый RTP",
     brand: "RTP",
@@ -1750,7 +1748,7 @@ export const dataRTPAdir = [
   // 9. drugoyPPR — Прочие PPR фитинги (Опора, Обводное колено, Заглушка)
   // ═══════════════════════════════════════════════════════════
   {
-    id: 109,
+    id: "Опора с защелкой PPR 20ф PN25 белый RTP",
     img: oporaPPR,
     name: "Опора с защелкой PPR 20ф PN25 белый RTP",
     brand: "RTP",
@@ -1764,7 +1762,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 111,
+    id: "Опора с защелкой PPR 25ф PN25 серый RTP",
     img: oporaPPR,
     name: "Опора с защелкой PPR 25ф PN25 серый RTP",
     brand: "RTP",
@@ -1778,7 +1776,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 112,
+    id: "Опора с защелкой PPR 32ф PN25 белый RTP",
     img: oporaPPR,
     name: "Опора с защелкой PPR 32ф PN25 белый RTP",
     brand: "RTP",
@@ -1792,7 +1790,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 113,
+    id: "Опора с защелкой PPR 40ф PN25 белый RTP",
     img: oporaPPR,
     name: "Опора с защелкой PPR 40ф PN25 белый RTP",
     brand: "RTP",
@@ -1806,7 +1804,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 114,
+    id: "Обводное колено с муфтой PPR 20ф PN25 белый RTP",
     img: mostikPPR,
     name: "Обводное колено с муфтой PPR 20ф PN25 белый RTP",
     brand: "RTP",
@@ -1820,7 +1818,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 115,
+    id: "Обводное колено с муфтой PPR 25ф PN25 белый RTP",
     img: mostikPPR,
     name: "Обводное колено с муфтой PPR 25ф PN25 белый RTP",
     brand: "RTP",
@@ -1834,7 +1832,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 116,
+    id: "Обводное колено с муфтой PPR 32ф PN25 белый RTP",
     img: mostikPPR,
     name: "Обводное колено с муфтой PPR 32ф PN25 белый RTP",
     brand: "RTP",
@@ -1848,7 +1846,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 117,
+    id: "Обратный клапан 20ф PN25 белый RTP",
     img: obratniKlapn,
     name: "Обратный клапан 20ф PN25 белый RTP",
     brand: "RTP",
@@ -1862,7 +1860,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 118,
+    id: "Обратный клапан 25ф PN25 белый RTP",
     img: obratniKlapn,
     name: "Обратный клапан 25ф PN25 белый RTP",
     brand: "RTP",
@@ -1876,7 +1874,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 119,
+    id: "Обратный клапан 32ф PN25 белый RTP",
     img: obratniKlapn,
     name: "Обратный клапан 32ф PN25 белый RTP",
     brand: "RTP",
@@ -1890,7 +1888,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 120,
+    id: "Заглушка PPR 20ф PN25 белый RTP",
     img: zagulushkaPPR,
     name: "Заглушка PPR 20ф PN25 белый RTP",
     brand: "RTP",
@@ -1904,7 +1902,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 121,
+    id: "Заглушка PPR 25ф PN25 белый RTP",
     img: zagulushkaPPR,
     name: "Заглушка PPR 25ф PN25 белый RTP",
     brand: "RTP",
@@ -1918,7 +1916,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 122,
+    id: "Заглушка PPR 32ф PN25 белый RTP",
     img: zagulushkaPPR,
     name: "Заглушка PPR 32ф PN25 белый RTP",
     brand: "RTP",
@@ -1932,7 +1930,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 123,
+    id: "Заглушка PPR 40ф PN25 белый RTP",
     img: zagulushkaPPR,
     name: "Заглушка PPR 40ф PN25 белый RTP",
     brand: "RTP",
@@ -1950,7 +1948,7 @@ export const dataRTPAdir = [
   // 10. trubaPERT — Труба PERT (тёплый пол) + Скобы
   // ═══════════════════════════════════════════════════════════
   {
-    id: 124,
+    id: "Труба PERT 16х2.0х100 красный RTP",
     img: toplipolRTP,
     name: "Труба PERT 16х2.0х100 красный RTP",
     brand: "RTP",
@@ -1964,7 +1962,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 125,
+    id: "Труба PERT 16х2.0х200 красный RTP",
     img: toplipolRTP,
     name: "Труба PERT 16х2.0х200 красный RTP",
     brand: "RTP",
@@ -1978,7 +1976,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 126,
+    id: "Труба PERT 16х2.0х600 красный RTP",
     img: toplipolRTP,
     name: "Труба PERT 16х2.0х600 красный RTP",
     brand: "RTP",
@@ -1992,7 +1990,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 127,
+    id: "Труба PERT 16х2.0х100 серый RTP",
     img: toplipolRTPSer,
     name: "Труба PERT 16х2.0х100 серый RTP",
     brand: "RTP",
@@ -2006,7 +2004,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 128,
+    id: "Труба PERT 16х2.0х200 серый RTP",
     img: toplipolRTPSer,
     name: "Труба PERT 16х2.0х200 серый RTP",
     brand: "RTP",
@@ -2034,7 +2032,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 129,
+    id: "Труба PERT 20х2.0х200 красный RTP",
     img: toplipolRTP,
     name: "Труба PERT 20х2.0х200 красный RTP",
     brand: "RTP",
@@ -2062,7 +2060,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 333333,
+    id: "Труба металлопластиковая PERT-AL-PERT 16х2,0х200, белый, РТП",
     img: mentalaplast,
     name: "Труба металлопластиковая PERT-AL-PERT 16х2,0х200, белый, РТП",
     brand: "RTP",
@@ -2095,7 +2093,7 @@ export const dataRTPAdir = [
   // 11. trubaVK — Трубы ВК (внутренняя канализация, серый)
   // ═══════════════════════════════════════════════════════════
   {
-    id: 131,
+    id: "Труба ВК ПП 50х1,8х250 серый RTP",
     img: trubaVkRTP50,
     name: "Труба ВК ПП 50х1,8х250 серый RTP",
     brand: "RTP",
@@ -2109,7 +2107,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 132,
+    id: "Труба ВК ПП 50х1,8х500 серый RTP",
     img: trubaVkRTP50,
     name: "Труба ВК ПП 50х1,8х500 серый RTP",
     brand: "RTP",
@@ -2123,7 +2121,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 133,
+    id: "Труба ВК ПП 50х1,8х1000 серый RTP",
     img: trubaVkRTP50,
     name: "Труба ВК ПП 50х1,8х1000 серый RTP",
     brand: "RTP",
@@ -2138,7 +2136,7 @@ export const dataRTPAdir = [
     
   },
   {
-    id: 134,
+    id: "Труба ВК ПП 50х1,8х2000 серый RTP",
     img: trubaVkRTP50,
     name: "Труба ВК ПП 50х1,8х2000 серый RTP",
     brand: "RTP",
@@ -2152,7 +2150,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 135,
+    id: "Труба ВК ПП 50х1,8х3000 серый RTP",
     img: trubaVkRTP50,
     name: "Труба ВК ПП 50х1,8х3000 серый RTP",
     brand: "RTP",
@@ -2166,7 +2164,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 136,
+    id: "Труба ВК ПП 76х2.7х1000 серый RTP",
     img: trubaVkRTP50,
     name: "Труба ВК ПП 76х2.7х1000 серый RTP",
     brand: "RTP",
@@ -2180,7 +2178,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 137,
+    id: "Труба ВК ПП 76х2.7х2000 серый RTP",
     img: trubaVkRTP50,
     name: "Труба ВК ПП 76х2.7х2000 серый RTP",
     brand: "RTP",
@@ -2194,7 +2192,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 138,
+    id: "Труба ВК ПП 76х2.7х3000 серый RTP",
     img: trubaVkRTP50,
     name: "Труба ВК ПП 76х2.7х3000 серый RTP",
     brand: "RTP",
@@ -2208,7 +2206,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 139,
+    id: "Труба ВК ПП 110х2.7х250 серый RTP",
     img: trubaVkRTP,
     name: "Труба ВК ПП 110х2.7х250 серый RTP",
     brand: "RTP",
@@ -2222,7 +2220,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 140,
+    id: "Труба ВК ПП 110х2.7х500 серый RTP",
     img: trubaVkRTP,
     name: "Труба ВК ПП 110х2.7х500 серый RTP",
     brand: "RTP",
@@ -2236,7 +2234,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 141,
+    id: "Труба ВК ПП 110х2.7х1000 серый RTP",
     img: trubaVkRTP,
     name: "Труба ВК ПП 110х2.7х1000 серый RTP",
     brand: "RTP",
@@ -2250,7 +2248,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 142,
+    id: "Труба ВК ПП 110х2.7х2000 серый RTP",
     img: trubaVkRTP,
     name: "Труба ВК ПП 110х2.7х2000 серый RTP",
     brand: "RTP",
@@ -2264,7 +2262,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 143,
+    id: "Труба ВК ПП 110х2.7х3000 серый RTP",
     img: trubaVkRTP,
     name: "Труба ВК ПП 110х2.7х3000 серый RTP",
     brand: "RTP",
@@ -2282,7 +2280,7 @@ export const dataRTPAdir = [
   // 12. trubaNK — Трубы НК (наружная канализация, рыжий)
   // ═══════════════════════════════════════════════════════════
   {
-    id: 145,
+    id: "Труба НК ПП 110х3.4х500 рыжый RTP",
     img: trubaNrRTP,
     name: "Труба НК ПП 110х3.4х500 рыжый RTP",
     brand: "RTP",
@@ -2296,7 +2294,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 146,
+    id: "Труба НК ПП 110х3.4х1000 рыжый RTP",
     img: trubaNrRTP,
     name: "Труба НК ПП 110х3.4х1000 рыжый RTP",
     brand: "RTP",
@@ -2310,7 +2308,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 147,
+    id: "Труба НК ПП 110х3.4х2000 рыжый RTP",
     img: trubaNrRTP,
     name: "Труба НК ПП 110х3.4х2000 рыжый RTP",
     brand: "RTP",
@@ -2324,7 +2322,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 148,
+    id: "Труба НК ПП 110х3.4х3000 рыжый RTP",
     img: trubaNrRTP,
     name: "Труба НК ПП 110х3.4х3000 рыжый RTP",
     brand: "RTP",
@@ -2338,7 +2336,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 149,
+    id: "Труба НК ПП 160х4,9х500 рыжый RTP",
     img: trubaNrRTP,
     name: "Труба НК ПП 160х4,9х500 рыжый RTP",
     brand: "RTP",
@@ -2352,7 +2350,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 150,
+    id: "Труба НК ПП 160х4,9х1000 рыжый RTP",
     img: trubaNrRTP,
     name: "Труба НК ПП 160х4,9х1000 рыжый RTP",
     brand: "RTP",
@@ -2366,7 +2364,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 151,
+    id: "Труба НК ПП 160х4,9х2000 рыжый RTP",
     img: trubaNrRTP,
     name: "Труба НК ПП 160х4,9х2000 рыжый RTP",
     brand: "RTP",
@@ -2379,7 +2377,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 152,
+    id: "Труба НК ПП 160х4,9х3000 рыжый RTP",
     img: trubaNrRTP,
     name: "Труба НК ПП 160х4,9х3000 рыжый RTP",
     brand: "RTP",
@@ -2397,7 +2395,7 @@ export const dataRTPAdir = [
   // 13. fitingVK — Фитинги ВК (отводы, тройники, муфты, хомуты и др.)
   // ═══════════════════════════════════════════════════════════
   {
-    id: 153,
+    id: "Потрубок компенсационный ВК ПП 110х87 К,серый RTP",
     img: patrubkaVk110,
     name: "Потрубок компенсационный ВК ПП 110х87 К,серый RTP",
     brand: "RTP",
@@ -2411,7 +2409,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 154,
+    id: "Потрубок компенсационный ВК ПП 50х87 К,серый RTP",
     img: patrubkaVk,
     name: "Потрубок компенсационный ВК ПП 50х87 К,серый RTP",
     brand: "RTP",
@@ -2425,7 +2423,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 155,
+    id: "Потрубок гофра ВК ПП 50х87 К,серый RTP",
     img: patrubkaVkGip50,
     name: "Потрубок гофра ВК ПП 50х87 К,серый RTP",
     brand: "RTP",
@@ -2438,7 +2436,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 156,
+    id: "Отвод ВК ПП 50х45 К,серый RTP",
     img: otvod5045,
     name: "Отвод ВК ПП 50х45 К,серый RTP",
     brand: "RTP",
@@ -2452,7 +2450,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 157,
+    id: "Отвод ВК ПП 50х87 К,серый RTP",
     img: otvod5087,
     name: "Отвод ВК ПП 50х87 К,серый RTP",
     brand: "RTP",
@@ -2466,7 +2464,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 1585858,
+    id: "Отвод ВК ПП 75х45 К,серый RTP",
     img: otvod7545,
     name: "Отвод ВК ПП 75х45 К,серый RTP",
     brand: "RTP",
@@ -2480,7 +2478,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 159,
+    id: "Отвод ВК ПП 75х87 К,серый RTP",
     img: otvod7587,
     name: "Отвод ВК ПП 75х87 К,серый RTP",
     brand: "RTP",
@@ -2494,7 +2492,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 160,
+    id: "Отвод ВК ПП 110х87 К,серый RTP",
     img: otvod11087,
     name: "Отвод ВК ПП 110х87 К,серый RTP",
     brand: "RTP",
@@ -2508,7 +2506,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 161,
+    id: "Отвод ВК ПП 110х45° К,серый RTP",
     img: otvod11045,
     name: "Отвод ВК ПП 110х45° К,серый RTP",
     brand: "RTP",
@@ -2522,7 +2520,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 162,
+    id: "Отвод ВК ПП 110х15° К,серый RTP",
     img: otvod11015,
     name: "Отвод ВК ПП 110х15° К,серый RTP",
     brand: "RTP",
@@ -2536,7 +2534,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 163,
+    id: "Отвод ВК ПП 110х30° К,серый RTP",
     img: otvod11030,
     name: "Отвод ВК ПП 110х30° К,серый RTP",
     brand: "RTP",
@@ -2550,7 +2548,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 164,
+    id: "Отвод ВК ПП 110х67° К,серый RTP",
     img: otvod11067,
     name: "Отвод ВК ПП 110х67° К,серый RTP",
     brand: "RTP",
@@ -2566,7 +2564,7 @@ export const dataRTPAdir = [
 
   // traynik vk
   {
-    id: 165,
+    id: "Тройник ВК ПП 50\\50\\45° К,серый RTP",
     img: traynikVk505045,
     name: "Тройник ВК ПП 50\\50\\45° К,серый RTP",
     brand: "RTP",
@@ -2580,7 +2578,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 166,
+    id: "Тройник ВК ПП 50\\50\\87° К,серый RTP",
     img: traynikVk505087,
     name: "Тройник ВК ПП 50\\50\\87° К,серый RTP",
     brand: "RTP",
@@ -2594,7 +2592,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 167,
+    id: "Тройник ВК ПП 75\\50\\45° К,серый RTP",
     img: traynik757545,
     name: "Тройник ВК ПП 75\\50\\45° К,серый RTP",
     brand: "RTP",
@@ -2608,7 +2606,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 168,
+    id: "Тройник ВК ПП 75\\50\\87° К,серый RTP",
     img: traynik757587,
     name: "Тройник ВК ПП 75\\50\\87° К,серый RTP",
     brand: "RTP",
@@ -2622,7 +2620,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 169,
+    id: "Тройник ВК ПП 75\\75\\45° К,серый RTP",
     img: traynik757545,
     name: "Тройник ВК ПП 75\\75\\45° К,серый RTP",
     brand: "RTP",
@@ -2636,7 +2634,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 170170,
+    id: "Тройник ВК ПП 75\\75\\87° К,серый RTP",
     img: traynik757587,
     name: "Тройник ВК ПП 75\\75\\87° К,серый RTP",
     brand: "RTP",
@@ -2650,7 +2648,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 171,
+    id: "Тройник ВК ПП 110\\110\\87° К,серый RTP",
     img: traynik11011087,
     name: "Тройник ВК ПП 110\\110\\87° К,серый RTP",
     brand: "RTP",
@@ -2664,7 +2662,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 172,
+    id: "Тройник ВК ПП 110\\110\\45° К,серый RTP",
     img: traynik11011045,
     name: "Тройник ВК ПП 110\\110\\45° К,серый RTP",
     brand: "RTP",
@@ -2678,7 +2676,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 173,
+    id: "Тройник ВК ПП 110\\50\\87° К,серый RTP",
     img: traynik1105087,
     name: "Тройник ВК ПП 110\\50\\87° К,серый RTP",
     brand: "RTP",
@@ -2692,7 +2690,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 174,
+    id: "Тройник ВК ПП 110\\50\\45° К,серый RTP",
     img: traynik1105045,
     name: "Тройник ВК ПП 110\\50\\45° К,серый RTP",
     brand: "RTP",
@@ -2706,7 +2704,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 175,
+    id: "Тройник ВК ПП 110\\76\\87° К,серый RTP",
     img: traynik1105087,
     name: "Тройник ВК ПП 110\\76\\87° К,серый RTP",
     brand: "RTP",
@@ -2720,7 +2718,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 176,
+    id: "Тройник ВК ПП 110\\76\\45° К,серый RTP",
     img: traynik1107545,
     name: "Тройник ВК ПП 110\\76\\45° К,серый RTP",
     brand: "RTP",
@@ -2736,7 +2734,7 @@ export const dataRTPAdir = [
 
   // revizya vk
   {
-    id: 177,
+    id: "Ревизия с крышкой НК ПП 50х87° К,серый RTP",
     img: reviziyaVk,
     name: "Ревизия с крышкой НК ПП 50х87° К,серый RTP",
     brand: "RTP",
@@ -2750,7 +2748,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 178,
+    id: "Ревизия с крышкой НК ПП 76х87° К,серый RTP",
     img: reviziyaVk,
     name: "Ревизия с крышкой НК ПП 76х87° К,серый RTP",
     brand: "RTP",
@@ -2764,7 +2762,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 179,
+    id: "Ревизия с крышкой НК ПП 110х87° К,серый RTP",
     img: reviziyaVk,
     name: "Ревизия с крышкой НК ПП 110х87° К,серый RTP",
     brand: "RTP",
@@ -2779,7 +2777,7 @@ export const dataRTPAdir = [
   },
   // zagulishka
   {
-    id: 180,
+    id: "Заглушка ВК ПП 110х87° К,серый RTP",
     img: zagulushkaVk,
     name: "Заглушка ВК ПП 110х87° К,серый RTP",
     brand: "RTP",
@@ -2793,7 +2791,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 181,
+    id: "Заглушка ВК ПП 76х87° К,серый RTP",
     img: zagulushkaVk,
     name: "Заглушка ВК ПП 76х87° К,серый RTP",
     brand: "RTP",
@@ -2807,7 +2805,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 182,
+    id: "Заглушка ВК ПП 50х87° К,серый RTP",
     img: zagulushkaVk,
     name: "Заглушка ВК ПП 50х87° К,серый RTP",
     brand: "RTP",
@@ -2823,7 +2821,7 @@ export const dataRTPAdir = [
 
   //mufta
   {
-    id: 183,
+    id: "Муфта двухраструбная ВК ПП 50х87° К,серый RTP",
     img: muftaVk75,
     name: "Муфта двухраструбная ВК ПП 50х87° К,серый RTP",
     brand: "RTP",
@@ -2837,7 +2835,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 184,
+    id: "Муфта двухраструбная ВК ПП 76х87° К,серый RTP",
     img: muftaVk75,
     name: "Муфта двухраструбная ВК ПП 76х87° К,серый RTP",
     brand: "RTP",
@@ -2851,7 +2849,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 185,
+    id: "Муфта двухраструбная ВК ПП 110х87° К,серый RTP",
     img: muftaVk,
     name: "Муфта двухраструбная ВК ПП 110х87° К,серый RTP",
     brand: "RTP",
@@ -2867,7 +2865,7 @@ export const dataRTPAdir = [
 
   // perahod vk
   {
-    id: 186,
+    id: "Редукция ВК ПП 76\\50 К,серый RTP",
     img: reduksiya7550,
     name: "Редукция ВК ПП 76\\50 К,серый RTP",
     brand: "RTP",
@@ -2881,7 +2879,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 187,
+    id: "Редукция ВК ПП 110\\50 К,серый RTP",
     img: reduksiya11050,
     name: "Редукция ВК ПП 110\\50 К,серый RTP",
     brand: "RTP",
@@ -2895,7 +2893,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 189,
+    id: "Редукция ВК ПП 110\\76 К,серый RTP",
     img: reduksiya7550,
     name: "Редукция ВК ПП 110\\76 К,серый RTP",
     brand: "RTP",
@@ -2909,7 +2907,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 190,
+    id: "Переход с Чугуна на пластик ВК ПП 100\\124 К,серый RTP",
     img: perehodChu,
     name: "Переход с Чугуна на пластик ВК ПП 100\\124 К,серый RTP",
     brand: "RTP",
@@ -2955,7 +2953,7 @@ export const dataRTPAdir = [
 
   // kreztavina
   {
-    id: 193,
+    id: "Крестовина двухплоскостная ВК ПП 110\\110\\50 45° К,серый RTP лев.",
     img: chetvertak11050lev,
     name: "Крестовина двухплоскостная ВК ПП 110\\110\\50 45° К,серый RTP лев.",
     brand: "RTP",
@@ -2969,7 +2967,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 194,
+    id: "Крестовина двухплоскостная ВК ПП 110\\110\\50 45° К,серый RTP пра.",
     img: chetvertak11050prv,
     name: "Крестовина двухплоскостная ВК ПП 110\\110\\50 45° К,серый RTP пра.",
     brand: "RTP",
@@ -2983,7 +2981,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 195,
+    id: "Крестовина двухплоскостная ВК ПП 110\\110\\110 45° К,серый RTP",
     img: chetvertak110110,
     name: "Крестовина двухплоскостная ВК ПП 110\\110\\110 45° К,серый RTP",
     brand: "RTP",
@@ -2997,7 +2995,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 196,
+    id: "Крестовина одноплоскостная ВК ПП 110\\110\\100 87° К,серый RTP",
     img: kres,
     name: "Крестовина одноплоскостная ВК ПП 110\\110\\100 87° К,серый RTP",
     brand: "RTP",
@@ -3011,7 +3009,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 197,
+    id: "Крестовина одноплоскостная ВК ПП 110\\50\\50 87° К,серый RTP",
     img: kres11050,
     name: "Крестовина одноплоскостная ВК ПП 110\\50\\50 87° К,серый RTP",
     brand: "RTP",
@@ -3025,7 +3023,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 198,
+    id: "Крестовина одноплоскостная ВК ПП 110\\50\\50 45° К,серый RTP",
     img: kres1105045,
     name: "Крестовина одноплоскостная ВК ПП 110\\50\\50 45° К,серый RTP",
     brand: "RTP",
@@ -3041,7 +3039,7 @@ export const dataRTPAdir = [
 
   // obratniy klapn
   {
-    id: 199,
+    id: "Обратный клапан ВК ПП 50ф К,серый RTP",
     img: obratniyKlapn50,
     name: "Обратный клапан ВК ПП 50ф К,серый RTP",
     brand: "RTP",
@@ -3055,7 +3053,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 200,
+    id: "Обратный клапан ВК ПП 110ф К,серый RTP",
     img: obratniyKlapn110,
     name: "Обратный клапан ВК ПП 110ф К,серый RTP",
     brand: "RTP",
@@ -3071,7 +3069,7 @@ export const dataRTPAdir = [
 
   // klips i homut
   {
-    id: 201,
+    id: "(Клипс) Хомут с защелкой ВК ПП 110х87 К,серый RTP",
     img: klipsVk,
     name: "(Клипс) Хомут с защелкой ВК ПП 110х87 К,серый RTP",
     brand: "RTP",
@@ -3085,7 +3083,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 202,
+    id: "(Клипс) Хомут с защелкой ВК ПП 76х87 К,серый RTP",
     img: klipsVk,
     name: "(Клипс) Хомут с защелкой ВК ПП 76х87 К,серый RTP",
     brand: "RTP",
@@ -3099,7 +3097,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 203,
+    id: "(Клипс) Хомут с защелкой ВК ПП 50х87 К,серый RTP",
     img: klipsVk,
     name: "(Клипс) Хомут с защелкой ВК ПП 50х87 К,серый RTP",
     brand: "RTP",
@@ -3113,7 +3111,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 204,
+    id: "Хомут в компл (М8) металл 1\\2 (20-25) RTP",
     img: xomut,
     name: "Хомут в компл (М8) металл 1\\2 (20-25) RTP",
     brand: "RTP",
@@ -3127,7 +3125,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 205,
+    id: "Хомут в компл (М8) металл 1\\2 (25-29) RTP",
     img: xomut,
     name: "Хомут в компл (М8) металл 1\\2 (25-29) RTP",
     brand: "RTP",
@@ -3141,7 +3139,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 206,
+    id: "Хомут в компл (М8) металл 1\\2 (32-34) RTP",
     img: xomut,
     name: "Хомут в компл (М8) металл 1\\2 (32-34) RTP",
     brand: "RTP",
@@ -3155,7 +3153,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 207,
+    id: "Хомут в компл (М8) металл1 1\\2 (47-52) RTP",
     img: xomut,
     name: "Хомут в компл (М8) металл1 1\\2 (47-52) RTP",
     brand: "RTP",
@@ -3169,7 +3167,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 208,
+    id: "Хомут в компл (М8) металл2 1\\2 (73-80) RTP",
     img: xomut,
     name: "Хомут в компл (М8) металл2 1\\2 (73-80) RTP",
     brand: "RTP",
@@ -3183,7 +3181,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 209,
+    id: "Хомут в компл (М10) металл4 1\\2 (105-115) RTP",
     img: xomut,
     name: "Хомут в компл (М10) металл4 1\\2 (105-115) RTP",
     brand: "RTP",
@@ -3197,7 +3195,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 210,
+    id: "Хомут в компл (М10) металл6 1\\2 (155-162) RTP",
     img: xomut,
     name: "Хомут в компл (М10) металл6 1\\2 (155-162) RTP",
     brand: "RTP",
@@ -3215,7 +3213,7 @@ export const dataRTPAdir = [
   // 14. fitingNK — Фитинги НК (наружная канализация, рыжий)
   // ═══════════════════════════════════════════════════════════
   {
-    id: 211,
+    id: "Отвод НК ПП 110х87 К,рыжый RTP",
     img: otvodNk,
     name: "Отвод НК ПП 110х87 К,рыжый RTP",
     brand: "RTP",
@@ -3229,7 +3227,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 212,
+    id: "Отвод НК ПП 110х45° К,рыжый RTP",
     img: otvodNk45,
     name: "Отвод НК ПП 110х45° К,рыжый RTP",
     brand: "RTP",
@@ -3243,7 +3241,7 @@ export const dataRTPAdir = [
     isActive: true,
   },
   {
-    id: 213,
+    id: "Отвод НК ПП 160х87 К,рыжый RTP",
     img: otvodNk,
     name: "Отвод НК ПП 160х87 К,рыжый RTP",
     brand: "RTP",
@@ -3257,7 +3255,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 214,
+    id: "Отвод НК ПП 160х45° К,рыжый RTP",
     img: otvodNk45,
     name: "Отвод НК ПП 160х45° К,рыжый RTP",
     brand: "RTP",
@@ -3271,7 +3269,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 215,
+    id: "Тройник НК ПП 110\\110\\87 К,рыжый RTP",
     img: traynikNk11087,
     name: "Тройник НК ПП 110\\110\\87 К,рыжый RTP",
     brand: "RTP",
@@ -3285,7 +3283,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 216,
+    id: "Тройник НК ПП 110\\110\\45 К,рыжый RTP",
     img: traynikNk11045,
     name: "Тройник НК ПП 110\\110\\45 К,рыжый RTP",
     brand: "RTP",
@@ -3299,7 +3297,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 217,
+    id: "Тройник НК ПП 160\\160\\87 К,рыжый RTP",
     img: traynikNk11087,
     name: "Тройник НК ПП 160\\160\\87 К,рыжый RTP",
     brand: "RTP",
@@ -3313,7 +3311,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 218,
+    id: "Тройник НК ПП 160\\160\\45 К,рыжый RTP",
     img: traynikNk11045,
     name: "Тройник НК ПП 160\\160\\45 К,рыжый RTP",
     brand: "RTP",
@@ -3327,7 +3325,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 219,
+    id: "Тройник НК ПП 160\\110х87 К,рыжый RTP",
     img: traynikNk16011087,
     name: "Тройник НК ПП 160\\110х87 К,рыжый RTP",
     brand: "RTP",
@@ -3341,7 +3339,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 219010101,
+    id: "Тройник НК ПП 160\\110х45 К,рыжый RTP",
     img: traynikNk16011087,
     name: "Тройник НК ПП 160\\110х45 К,рыжый RTP",
     brand: "RTP",
@@ -3355,7 +3353,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 220,
+    id: "Ревизия с крышкой НК ПП 110х87° К,рыжый RTP",
     img: reviziyaNk,
     name: "Ревизия с крышкой НК ПП 110х87° К,рыжый RTP",
     brand: "RTP",
@@ -3369,7 +3367,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 221,
+    id: "Ревизия с крышкой НК ПП 160\\110х87° К,рыжый RTP",
     img: reviziyaNk160110,
     name: "Ревизия с крышкой НК ПП 160\\110х87° К,рыжый RTP",
     brand: "RTP",
@@ -3383,7 +3381,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 222,
+    id: "Ревизия с крышкой НК ПП 160х87° К,рыжый RTP",
     img: reviziyaNk,
     name: "Ревизия с крышкой НК ПП 160х87° К,рыжый RTP",
     brand: "RTP",
@@ -3397,7 +3395,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 223,
+    id: "Заглушка НК ПП 110х87° К,рыжый RTP",
     img: zagulushkaNk,
     name: "Заглушка НК ПП 110х87° К,рыжый RTP",
     brand: "RTP",
@@ -3411,7 +3409,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 224,
+    id: "Заглушка НК ПП 160х87° К,рыжый RTP",
     img: zagulushkaNk,
     name: "Заглушка НК ПП 160х87° К,рыжый RTP",
     brand: "RTP",
@@ -3425,7 +3423,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 225,
+    id: "Муфта двухраструбная НК ПП 110х87° К,рыжый RTP",
     img: muftaNk,
     name: "Муфта двухраструбная НК ПП 110х87° К,рыжый RTP",
     brand: "RTP",
@@ -3439,7 +3437,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 226,
+    id: "Муфта двухраструбная НК ПП 160х87° К,рыжый RTP",
     img: muftaNk,
     name: "Муфта двухраструбная НК ПП 160х87° К,рыжый RTP",
     brand: "RTP",
@@ -3453,7 +3451,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 227,
+    id: "Редукция НК ПП 160\\110 К,серый RTP",
     img: reduksiyaNk160110,
     name: "Редукция НК ПП 160\\110 К,серый RTP",
     brand: "RTP",
@@ -3467,7 +3465,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 228,
+    id: "Обратный клапан НК ПП 110ф К,рыжый RTP",
     img: obratniyKlapnNk110,
     name: "Обратный клапан НК ПП 110ф К,рыжый RTP",
     brand: "RTP",
@@ -3481,7 +3479,7 @@ export const dataRTPAdir = [
     isActive: false,
   },
   {
-    id: 229,
+    id: "Обратный клапан НК ПП 160ф К,рыжый RTP",
     img: obratniyKlapn160,
     name: "Обратный клапан НК ПП 160ф К,рыжый RTP",
     brand: "RTP",
