@@ -49,6 +49,8 @@ import zagulushkaPPR from "@/assets/productImgs/rtp/zagulushkaPPR.webp";
 import toplipolRTP from "@/assets/productImgs/rtp/toplipolRTP.webp";
 import toplipolRTPSer from "@/assets/productImgs/rtp/toplipolRTPSer.webp";
 import skobaRTP from "@/assets/productImgs/rtp/skobaRTP.webp";
+import taker from "@/assets/productImgs/rtp/taker.webp"
+
 
 //rubaVK — Трубы ВК (внутренняя канализация, серый)
 import trubaVkRTP from "@/assets/productImgs/rtp/trubaVkRTP.webp";
