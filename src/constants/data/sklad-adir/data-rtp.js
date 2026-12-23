@@ -260,7 +260,7 @@ export const dataRTPAdir = [
     unit: "м",
     category: "trubaPPR",
     categoryName: "Труба ППР",
-    allResidual: 1240,
+    allResidual: 800,
     residualValue: "",
     isActive: true,
   },
