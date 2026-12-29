@@ -134,7 +134,7 @@ export const dataValfexSklad2 = [
   // 1. trubaPPR_PN20 — Труба PN20 (холодная вода)
   // ═══════════════════════════════════════════════════════════
   {
-    id: 1,
+    id: "Труба полипропиленовая SDR 6 (PN 20) 20ф белый VALFEX",
     img: trubaPPRPN20,
     name: "Труба полипропиленовая SDR 6 (PN 20) 20ф белый VALFEX",
     brand: "VALFEX",
@@ -148,7 +148,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 2,
+    id: "Труба полипропиленовая SDR 6 (PN 20) 20ф белый VALFEX PRO",
     img: trubaPPRPN20,
     name: "Труба полипропиленовая SDR 6 (PN 20) 20ф белый VALFEX PRO",
     brand: "VALFEX PRO",
@@ -171,12 +171,12 @@ export const dataValfexSklad2 = [
     unit: "м",
     category: "trubaPPR",
     categoryName: "Труба ППР",
-    allResidual: 3800,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 4,
+    id: "Труба полипропиленовая SDR 6 (PN 20) 25ф белый VALFEX PRO",
     img: trubaPPRPN20,
     name: "Труба полипропиленовая SDR 6 (PN 20) 25ф белый VALFEX PRO",
     brand: "VALFEX PRO",
@@ -199,9 +199,9 @@ export const dataValfexSklad2 = [
     unit: "м",
     category: "trubaPPR",
     categoryName: "Труба ППР",
-    allResidual: 3600,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
     id: "Труба полипропиленовая SDR 6 (PN 20) 40ф белый VALFEX",
@@ -213,9 +213,9 @@ export const dataValfexSklad2 = [
     unit: "м",
     category: "trubaPPR",
     categoryName: "Труба ППР",
-    allResidual: 1360,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
     id: "Труба полипропиленовая SDR 6 (PN 20) 50ф белый VALFEX",
@@ -232,7 +232,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 8989889898,
+    id: "Труба полипропиленовая SDR 6 (PN 20) 63ф белый VALFEX",
     img: trubaPPRPN20,
     name: "Труба полипропиленовая SDR 6 (PN 20) 63ф белый VALFEX",
     brand: "VALFEX",
@@ -259,9 +259,9 @@ export const dataValfexSklad2 = [
     unit: "м",
     category: "trubaPPR",
     categoryName: "Труба ППР",
-    allResidual: 23380,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
     id: "Труба полипропиленовая армированная стекловолокном SDR 6 (PN 25) 25ф белый VALFEX",
@@ -273,9 +273,9 @@ export const dataValfexSklad2 = [
     unit: "м",
     category: "trubaPPR",
     categoryName: "Труба ППР",
-    allResidual: 8100,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
     id: "Труба полипропиленовая армированная стекловолокном SDR 6 (PN 25) 32ф белый VALFEX",
@@ -287,9 +287,9 @@ export const dataValfexSklad2 = [
     unit: "м",
     category: "trubaPPR",
     categoryName: "Труба ППР",
-    allResidual: 2940,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
     id: "Труба полипропиленовая армированная стекловолокном SDR 6 (PN 25) 40ф белый VALFEX",
@@ -301,9 +301,9 @@ export const dataValfexSklad2 = [
     unit: "м",
     category: "trubaPPR",
     categoryName: "Труба ППР",
-    allResidual: 4840,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
     id: "Труба полипропиленовая армированная стекловолокном SDR 6 (PN 25) 50ф белый VALFEX",
@@ -338,7 +338,7 @@ export const dataValfexSklad2 = [
   // trubaPPR_ALU — Труба PN25 (армированная алюминием)
   // ═══════════════════════════════════════════════════════════
   {
-    id: 15,
+    id: "Труба армированная алюминием 20х3,4 Valfex",
     img: trubaPPRPN25Alm,
     name: "Труба армированная алюминием 20х3,4 Valfex",
     brand: "VALFEX",
@@ -361,9 +361,9 @@ export const dataValfexSklad2 = [
     unit: "м",
     category: "trubaPPR",
     categoryName: "Труба ППР",
-    allResidual: 900,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
     id: "Труба армированная алюминием 32х5.4 Valfex",
@@ -380,7 +380,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 18,
+    id: "Труба армированная алюминием 40х6,7 Valfex",
     img: trubaPPRPN25Alm,
     name: "Труба армированная алюминием 40х6,7 Valfex",
     brand: "VALFEX",
@@ -398,7 +398,7 @@ export const dataValfexSklad2 = [
   // 2. muftaPPR — Муфта соединительная
   // ═══════════════════════════════════════════════════════════
   {
-    id: 19,
+    id: "Муфта соединительная 20ф белый VALFEX",
     img: muftaPPR,
     name: "Муфта соединительная 20ф белый VALFEX",
     brand: "VALFEX",
@@ -407,12 +407,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "muftaPPR",
     categoryName: "Муфта ППР",
-    allResidual: 43000,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 20,
+    id: "Муфта соединительная 25ф белый VALFEX",
     img: muftaPPR,
     name: "Муфта соединительная 25ф белый VALFEX",
     brand: "VALFEX",
@@ -421,12 +421,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "muftaPPR",
     categoryName: "Муфта ППР",
-    allResidual: 23400,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 21,
+    id: "Муфта соединительная 32ф белый VALFEX",
     img: muftaPPR,
     name: "Муфта соединительная 32ф белый VALFEX",
     brand: "VALFEX",
@@ -435,12 +435,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "muftaPPR",
     categoryName: "Муфта ППР",
-    allResidual: 5100,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 22,
+    id: "Муфта соединительная 40ф белый VALFEX",
     img: muftaPPR,
     name: "Муфта соединительная 40ф белый VALFEX",
     brand: "VALFEX",
@@ -449,12 +449,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "muftaPPR",
     categoryName: "Муфта ППР",
-    allResidual: 2000,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 23,
+    id: "Муфта соединительная 50ф белый VALFEX",
     img: muftaPPR,
     name: "Муфта соединительная 50ф белый VALFEX",
     brand: "VALFEX",
@@ -468,7 +468,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 24,
+    id: "Муфта соединительная 63ф белый VALFEX",
     img: muftaPPR,
     name: "Муфта соединительная 63ф белый VALFEX",
     brand: "VALFEX",
@@ -484,7 +484,7 @@ export const dataValfexSklad2 = [
 
   // Муфта переходная ВН\НР
   {
-    id: 25,
+    id: "Муфта переходная ВН\\НР 25\\20ф белый VALFEX",
     img: muftaPPRVrNr,
     name: "Муфта переходная ВН\\НР 25\\20ф белый VALFEX",
     brand: "VALFEX",
@@ -498,7 +498,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 26,
+    id: "Муфта переходная ВН\\НР 32\\20ф белый VALFEX",
     img: muftaPPRVrNr,
     name: "Муфта переходная ВН\\НР 32\\20ф белый VALFEX",
     brand: "VALFEX",
@@ -512,7 +512,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 27,
+    id: "Муфта переходная ВН\\НР 32\\25ф белый VALFEX",
     img: muftaPPRVrNr,
     name: "Муфта переходная ВН\\НР 32\\25ф белый VALFEX",
     brand: "VALFEX",
@@ -526,7 +526,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 28,
+    id: "Муфта переходная ВН\\НР 40\\20ф белый VALFEX",
     img: muftaPPRVrNr,
     name: "Муфта переходная ВН\\НР 40\\20ф белый VALFEX",
     brand: "VALFEX",
@@ -540,7 +540,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 29,
+    id: "Муфта переходная ВН\\НР 40\\25ф белый VALFEX",
     img: muftaPPRVrNr,
     name: "Муфта переходная ВН\\НР 40\\25ф белый VALFEX",
     brand: "VALFEX",
@@ -554,7 +554,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 30,
+    id: "Муфта переходная ВН\\НР 40\\32ф белый VALFEX",
     img: muftaPPRVrNr,
     name: "Муфта переходная ВН\\НР 40\\32ф белый VALFEX",
     quantity: "200/25 шт",
@@ -568,7 +568,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 31,
+    id: "Муфта переходная ВН\\НР 50\\20ф белый VALFEX",
     img: muftaPPRVrNr,
     name: "Муфта переходная ВН\\НР 50\\20ф белый VALFEX",
     brand: "VALFEX",
@@ -582,7 +582,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 32,
+    id: "Муфта переходная ВН\\НР 50\\25ф белый VALFEX",
     img: muftaPPRVrNr,
     name: "Муфта переходная ВН\\НР 50\\25ф белый VALFEX",
     brand: "VALFEX",
@@ -596,7 +596,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 33,
+    id: "Муфта переходная ВН\\НР 50\\32ф белый VALFEX",
     img: muftaPPRVrNr,
     name: "Муфта переходная ВН\\НР 50\\32ф белый VALFEX",
     brand: "VALFEX",
@@ -610,7 +610,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 34,
+    id: "Муфта переходная ВН\\НР 50\\40ф белый VALFEX",
     img: muftaPPRVrNr,
     name: "Муфта переходная ВН\\НР 50\\40ф белый VALFEX",
     brand: "VALFEX",
@@ -626,7 +626,7 @@ export const dataValfexSklad2 = [
 
   // Муфта переходная ВН\ВН
   {
-    id: 35,
+    id: "Муфта переходная ВН\\ВН 25\\20ф белый VALFEX",
     img: muftaPPRVrVr,
     name: "Муфта переходная ВН\\ВН 25\\20ф белый VALFEX",
     brand: "VALFEX",
@@ -640,7 +640,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 36,
+    id: "Муфта переходная ВН\\ВН 32\\20ф белый VALFEX",
     img: muftaPPRVrVr,
     name: "Муфта переходная ВН\\ВН 32\\20ф белый VALFEX",
     brand: "VALFEX",
@@ -654,7 +654,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 37,
+    id: "Муфта переходная ВН\\ВН 32\\25ф белый VALFEX",
     img: muftaPPRVrVr,
     name: "Муфта переходная ВН\\ВН 32\\25ф белый VALFEX",
     brand: "VALFEX",
@@ -672,7 +672,7 @@ export const dataValfexSklad2 = [
   // 3. ugolnikPPR — Угольник 45° и 90°
   // ═══════════════════════════════════════════════════════════
   {
-    id: 38,
+    id: "Угольник 45° 20ф белый VALFEX",
     img: ugolRTP45,
     name: "Угольник 45° 20ф белый VALFEX",
     brand: "VALFEX",
@@ -681,12 +681,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "ugolnikPPR",
     categoryName: "Уголник ППР",
-    allResidual: 43600,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 39,
+    id:  "Угольник 45° 25ф белый VALFEX",
     img: ugolRTP45,
     name: "Угольник 45° 25ф белый VALFEX",
     brand: "VALFEX",
@@ -695,12 +695,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "ugolnikPPR",
     categoryName: "Уголник ППР",
-    allResidual: 34500,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 40,
+    id: "Угольник 45° 32ф белый VALFEX",
     img: ugolRTP45,
     name: "Угольник 45° 32ф белый VALFEX",
     brand: "VALFEX",
@@ -709,12 +709,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "ugolnikPPR",
     categoryName: "Уголник ППР",
-    allResidual: 14450,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 41,
+    id: "Угольник 45° 40ф белый VALFEX",
     img: ugolRTP45,
     name: "Угольник 45° 40ф белый VALFEX",
     brand: "VALFEX",
@@ -723,12 +723,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "ugolnikPPR",
     categoryName: "Уголник ППР",
-    allResidual: 7425,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 42,
+    id: "Угольник 45° 50ф белый VALFEX",
     img: ugolRTP45,
     name: "Угольник 45° 50ф белый VALFEX",
     brand: "VALFEX",
@@ -742,7 +742,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 43,
+    id: "Угольник 45° 63ф белый VALFEX",
     img: ugolRTP45,
     name: "Угольник 45° 63ф белый VALFEX",
     brand: "VALFEX",
@@ -756,7 +756,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 44,
+    id: "Угольник 90° 20ф белый VALFEX",
     img: ugolRTP90,
     name: "Угольник 90° 20ф белый VALFEX",
     brand: "VALFEX",
@@ -765,12 +765,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "ugolnikPPR",
     categoryName: "Уголник ППР",
-    allResidual: 98300,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 45,
+    id: "Угольник 90° 25ф белый VALFEX",
     img: ugolRTP90,
     name: "Угольник 90° 25ф белый VALFEX",
     brand: "VALFEX",
@@ -779,12 +779,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "ugolnikPPR",
     categoryName: "Уголник ППР",
-    allResidual: 39400,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 46,
+    id: "Угольник 90° 32ф белый VALFEX",
     img: ugolRTP90,
     name: "Угольник 90° 32ф белый VALFEX",
     brand: "VALFEX",
@@ -793,12 +793,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "ugolnikPPR",
     categoryName: "Уголник ППР",
-    allResidual: 16400,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 47,
+    id: "Угольник 90° 40ф белый VALFEX",
     img: ugolRTP90,
     name: "Угольник 90° 40ф белый VALFEX",
     brand: "VALFEX",
@@ -807,12 +807,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "ugolnikPPR",
     categoryName: "Уголник ППР",
-    allResidual: 6000,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 48,
+    id:  "Угольник 90° 50ф белый VALFEX",
     img: ugolRTP90,
     name: "Угольник 90° 50ф белый VALFEX",
     brand: "VALFEX",
@@ -826,7 +826,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 49,
+    id: "Угольник 90° 63ф белый VALFEX",
     img: ugolRTP90,
     name: "Угольник 90° 63ф белый VALFEX",
     brand: "VALFEX",
@@ -835,16 +835,16 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "ugolnikPPR",
     categoryName: "Уголник ППР",
-    allResidual: 220,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
 
   // ═══════════════════════════════════════════════════════════
   // 4. troynikPPR — Тройник + переходной + комбинированный
   // ═══════════════════════════════════════════════════════════
   {
-    id: 50,
+    id: "Тройник 20ф белый VALFEX",
     img: traynikPPR,
     name: "Тройник 20ф белый VALFEX",
     brand: "VALFEX",
@@ -853,12 +853,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "troynikPPR",
     categoryName: "Тройник ППР",
-    allResidual: 24000,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 51,
+    id:  "Тройник 25ф белый VALFEX",
     img: traynikPPR,
     name: "Тройник 25ф белый VALFEX",
     brand: "VALFEX",
@@ -872,7 +872,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 52,
+    id: "Тройник 32ф белый VALFEX",
     img: traynikPPR,
     name: "Тройник 32ф белый VALFEX",
     brand: "VALFEX",
@@ -881,12 +881,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "troynikPPR",
     categoryName: "Тройник ППР",
-    allResidual: 3225,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 53,
+    id: "Тройник 40ф белый VALFEX",
     img: traynikPPR,
     name: "Тройник 40ф белый VALFEX",
     brand: "VALFEX",
@@ -900,7 +900,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 54,
+    id: "Тройник 50ф белый VALFEX",
     img: traynikPPR,
     name: "Тройник 50ф белый VALFEX",
     brand: "VALFEX",
@@ -914,7 +914,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 55,
+    id: "Тройник 63ф белый VALFEX",
     img: traynikPPR,
     name: "Тройник 63ф белый VALFEX",
     brand: "VALFEX",
@@ -930,7 +930,7 @@ export const dataValfexSklad2 = [
 
   // Тройник переходной
   {
-    id: 56,
+    id: "Тройник переходной 25\\20\\25ф белый VALFEX",
     img: traynikPPRPr,
     name: "Тройник переходной 25\\20\\25ф белый VALFEX",
     brand: "VALFEX",
@@ -939,12 +939,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "troynikPPR",
     categoryName: "Тройник ППР",
-    allResidual: 2200,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 57,
+    id: "Тройник переходной 32\\20\\32ф белый VALFEX",
     img: traynikPPRPr,
     name: "Тройник переходной 32\\20\\32ф белый VALFEX",
     brand: "VALFEX",
@@ -958,7 +958,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 58,
+    id: "Тройник переходной 32\\25\\32ф белый VALFEX",
     img: traynikPPRPr,
     name: "Тройник переходной 32\\25\\32ф белый VALFEX",
     brand: "VALFEX",
@@ -972,7 +972,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 59,
+    id:  "Тройник переходной 40\\20\\40ф белый VALFEX",
     img: traynikPPRPr,
     name: "Тройник переходной 40\\20\\40ф белый VALFEX",
     brand: "VALFEX",
@@ -986,7 +986,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 60,
+    id: "Тройник переходной 40\\25\\40ф белый VALFEX",
     img: traynikPPRPr,
     name: "Тройник переходной 40\\25\\40ф белый VALFEX",
     brand: "VALFEX",
@@ -1000,7 +1000,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 61,
+    id: "Тройник переходной 40\\32\\40ф белый VALFEX",
     img: traynikPPRPr,
     name: "Тройник переходной 40\\32\\40ф белый VALFEX",
     brand: "VALFEX",
@@ -1014,7 +1014,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 62,
+    id: "Тройник переходной 50\\20\\50ф белый VALFEX",
     img: traynikPPRPr,
     name: "Тройник переходной 50\\20\\50ф белый VALFEX",
     brand: "VALFEX",
@@ -1028,7 +1028,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 63,
+    id: "Тройник переходной 50\\25\\50ф белый VALFEX",
     img: traynikPPRPr,
     name: "Тройник переходной 50\\25\\50ф белый VALFEX",
     brand: "VALFEX",
@@ -1042,7 +1042,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 64,
+    id: "Тройник переходной 50\\32\\50ф белый VALFEX",
     img: traynikPPRPr,
     name: "Тройник переходной 50\\32\\50ф белый VALFEX",
     brand: "VALFEX",
@@ -1056,7 +1056,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 65,
+    id:  "Тройник переходной 50\\40\\50ф белый VALFEX",
     img: traynikPPRPr,
     name: "Тройник переходной 50\\40\\50ф белый VALFEX",
     brand: "VALFEX",
@@ -1070,7 +1070,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 66,
+    id: "Тройник переходной 63\\20\\63ф белый VALFEX",
     img: traynikPPRPr,
     name: "Тройник переходной 63\\20\\63ф белый VALFEX",
     brand: "VALFEX",
@@ -1084,7 +1084,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 67,
+    id: "Тройник переходной 63\\25\\63ф белый VALFEX",
     img: traynikPPRPr,
     name: "Тройник переходной 63\\25\\63ф белый VALFEX",
     brand: "VALFEX",
@@ -1098,7 +1098,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 68,
+    id:  "Тройник переходной 63\\32\\63ф белый VALFEX",
     img: traynikPPRPr,
     name: "Тройник переходной 63\\32\\63ф белый VALFEX",
     brand: "VALFEX",
@@ -1112,7 +1112,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 69,
+    id: "Тройник переходной 63\\40\\63ф белый VALFEX",
     img: traynikPPRPr,
     name: "Тройник переходной 63\\40\\63ф белый VALFEX",
     brand: "VALFEX",
@@ -1128,7 +1128,7 @@ export const dataValfexSklad2 = [
 
   // Тройник комбинированный с ВР / НР
   {
-    id: 70,
+    id: "Тройник комбинированный с ВР 20х1\\2 VALFEX",
     img: traynikPPRVr,
     name: "Тройник комбинированный с ВР 20х1\\2 VALFEX",
     brand: "VALFEX",
@@ -1142,7 +1142,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 71,
+    id: "Тройник комбинированный с ВР 25х1\\2 VALFEX",
     img: traynikPPRVr,
     name: "Тройник комбинированный с ВР 25х1\\2 VALFEX",
     brand: "VALFEX",
@@ -1156,7 +1156,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 72,
+    id:  "Тройник комбинированный с ВР 25х3\\4 VALFEX",
     img: traynikPPRVr,
     name: "Тройник комбинированный с ВР 25х3\\4 VALFEX",
     brand: "VALFEX",
@@ -1170,7 +1170,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 73,
+    id: "Тройник комбинированный с ВР 32х1\\2 VALFEX",
     img: traynikPPRVr,
     name: "Тройник комбинированный с ВР 32х1\\2 VALFEX",
     brand: "VALFEX",
@@ -1184,7 +1184,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 74,
+    id: "Тройник комбинированный с НР 20х1\\2 VALFEX",
     img: traynikPPRNr,
     name: "Тройник комбинированный с НР 20х1\\2 VALFEX",
     brand: "VALFEX",
@@ -1198,7 +1198,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 75,
+    id: "Тройник комбинированный с НР 25х1\\2 VALFEX",
     img: traynikPPRNr,
     name: "Тройник комбинированный с НР 25х1\\2 VALFEX",
     brand: "VALFEX",
@@ -1212,7 +1212,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 76,
+    id: "Тройник комбинированный с НР 25х3\\4 VALFEX",
     img: traynikPPRNr,
     name: "Тройник комбинированный с НР 25х3\\4 VALFEX",
     brand: "VALFEX",
@@ -1226,7 +1226,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 77,
+    id:  "Тройник комбинированный с НР 32х1\\2 VALFEX",
     img: traynikPPRNr,
     name: "Тройник комбинированный с НР 32х1\\2 VALFEX",
     brand: "VALFEX",
@@ -1244,7 +1244,7 @@ export const dataValfexSklad2 = [
   // 5. kranPPR — Краны шаровые + Вентили
   // ═══════════════════════════════════════════════════════════
   {
-    id: 78,
+    id: "Кран шаровой 20ф белый VALFEX",
     img: kranPPR,
     name: "Кран шаровой 20ф белый VALFEX",
     brand: "VALFEX",
@@ -1258,7 +1258,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 79,
+    id: "Кран шаровой 25ф белый VALFEX",
     img: kranPPR,
     name: "Кран шаровой 25ф белый VALFEX",
     brand: "VALFEX",
@@ -1272,7 +1272,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 80,
+    id: "Кран шаровой 32ф белый VALFEX",
     img: kranPPR,
     name: "Кран шаровой 32ф белый VALFEX",
     brand: "VALFEX",
@@ -1286,7 +1286,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 81,
+    id: "Кран шаровой 40ф белый VALFEX",
     img: kranPPR,
     name: "Кран шаровой 40ф белый VALFEX",
     brand: "VALFEX",
@@ -1300,7 +1300,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 82,
+    id: "Кран шаровой 50ф белый VALFEX",
     img: kranPPR,
     name: "Кран шаровой 50ф белый VALFEX",
     brand: "VALFEX",
@@ -1314,7 +1314,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 83,
+    id: "Кран шаровой 63ф белый VALFEX",
     img: kranPPR,
     name: "Кран шаровой 63ф белый VALFEX",
     brand: "VALFEX",
@@ -1328,7 +1328,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 84,
+    id: "Кран шаровой для радиатора прямой 20х1\\2ф белый VALFEX",
     img: kranPPRRdPr,
     name: "Кран шаровой для радиатора прямой 20х1\\2ф белый VALFEX",
     brand: "VALFEX",
@@ -1342,7 +1342,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 85,
+    id: "Кран шаровой для радиатора прямой 25х1\\2ф белый VALFEX",
     img: kranPPRRdPr,
     name: "Кран шаровой для радиатора прямой 25х1\\2ф белый VALFEX",
     brand: "VALFEX",
@@ -1356,7 +1356,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 86,
+    id: "Кран шаровой для радиатора прямой 25х3\\4ф белый VALFEX",
     img: kranPPRRdPr,
     name: "Кран шаровой для радиатора прямой 25х3\\4ф белый VALFEX",
     brand: "VALFEX",
@@ -1370,7 +1370,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 87,
+    id: "Кран шаровой для радиатора угловой 20х1\\2ф белый VALFEX",
     img: kranPPRRdUg,
     name: "Кран шаровой для радиатора угловой 20х1\\2ф белый VALFEX",
     brand: "VALFEX",
@@ -1384,7 +1384,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 88,
+    id: "Кран шаровой для радиатора угловой 25х3\\4ф белый VALFEX",
     img: kranPPRRdUg,
     name: "Кран шаровой для радиатора угловой 25х3\\4ф белый VALFEX",
     brand: "VALFEX",
@@ -1398,7 +1398,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 89,
+    id: "Вентиль 90° с выходом ВН\\ВН 20х1\\2 белый VALFEX",
     img: vintelPPR,
     name: "Вентиль 90° с выходом ВН\\ВН 20х1\\2 белый VALFEX",
     brand: "VALFEX",
@@ -1412,7 +1412,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 90,
+    id: "Вентиль 90° с выходом ВН\\ВН 25х3\\4 белый VALFEX",
     img: vintelPPR,
     name: "Вентиль 90° с выходом ВН\\ВН 25х3\\4 белый VALFEX",
     brand: "VALFEX",
@@ -1421,12 +1421,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "kranPPR",
     categoryName: "Кран ППР",
-    allResidual: 120,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 91,
+    id: "Вентиль 90° с выходом ВН\\ВН 32х1 белый VALFEX",
     img: vintelPPR,
     name: "Вентиль 90° с выходом ВН\\ВН 32х1 белый VALFEX",
     brand: "VALFEX",
@@ -1443,7 +1443,7 @@ export const dataValfexSklad2 = [
   // 6. muftaKombPPR — Муфта комбинированная + Американка
   // ═══════════════════════════════════════════════════════════
   {
-    id: 95,
+    id: "Муфта комбинированная с В\\Р 20х1\\2ф белый VALFEX",
     img: muftaPPRKbVr,
     name: "Муфта комбинированная с В\\Р 20х1\\2ф белый VALFEX",
     brand: "VALFEX",
@@ -1457,7 +1457,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 96,
+    id: "Муфта комбинированная с В\\Р 20х3\\4ф белый VALFEX",
     img: muftaPPRKbVr,
     name: "Муфта комбинированная с В\\Р 20х3\\4ф белый VALFEX",
     brand: "VALFEX",
@@ -1471,7 +1471,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 97,
+    id: "Муфта комбинированная с В\\Р 25х3\\4ф белый VALFEX",
     img: muftaPPRKbVr,
     name: "Муфта комбинированная с В\\Р 25х3\\4ф белый VALFEX",
     brand: "VALFEX",
@@ -1485,7 +1485,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 98,
+    id: "Муфта комбинированная с В\\Р 32х1ф белый VALFEX",
     img: muftaPPRKbVr,
     name: "Муфта комбинированная с В\\Р 32х1ф белый VALFEX",
     brand: "VALFEX",
@@ -1499,7 +1499,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 99,
+    id: "Муфта комбинированная с В\\Р 40х1ф белый VALFEX",
     img: muftaPPRKbVr,
     name: "Муфта комбинированная с В\\Р 40х1ф белый VALFEX",
     brand: "VALFEX",
@@ -1513,7 +1513,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 100,
+    id:  "Муфта комбинированная с В\\Р 50х2ф белый VALFEX",
     img: muftaPPRKbVr,
     name: "Муфта комбинированная с В\\Р 50х2ф белый VALFEX",
     brand: "VALFEX",
@@ -1527,7 +1527,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 101,
+    id:  "Муфта комбинированная с В\\Р 63х2ф белый VALFEX",
     img: muftaPPRKbVr,
     name: "Муфта комбинированная с В\\Р 63х2ф белый VALFEX",
     brand: "VALFEX",
@@ -1541,7 +1541,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 102323232,
+    id: "Муфта комбинированная с Н\\Р 20х1\\2ф белый VALFEX",
     img: muftaPPRKbNr,
     name: "Муфта комбинированная с Н\\Р 20х1\\2ф белый VALFEX",
     brand: "VALFEX",
@@ -1550,12 +1550,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "muftaKombPPR",
     categoryName: "Муфта комб ППР",
-    allResidual: 1350,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 103,
+    id: "Муфта комбинированная с Н\\Р 20х3\\4ф белый VALFEX",
     img: muftaPPRKbNr,
     name: "Муфта комбинированная с Н\\Р 20х3\\4ф белый VALFEX",
     brand: "VALFEX",
@@ -1569,7 +1569,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 10444,
+    id: "Муфта комбинированная с Н\\Р 25х1\\2ф белый VALFEX",
     img: muftaPPRKbNr,
     name: "Муфта комбинированная с Н\\Р 25х1\\2ф белый VALFEX",
     brand: "VALFEX",
@@ -1578,12 +1578,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "muftaKombPPR",
     categoryName: "Муфта комб ППР",
-    allResidual: 1000,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 104,
+    id: "Муфта комбинированная с Н\\Р 25х3\\4ф белый VALFEX",
     img: muftaPPRKbNr,
     name: "Муфта комбинированная с Н\\Р 25х3\\4ф белый VALFEX",
     brand: "VALFEX",
@@ -1592,12 +1592,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "muftaKombPPR",
     categoryName: "Муфта комб ППР",
-    allResidual: 1200,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 105,
+    id: "Муфта комбинированная с Н\\Р 32х1ф белый VALFEX",
     img: muftaPPRKbNr,
     name: "Муфта комбинированная с Н\\Р 32х1ф белый VALFEX",
     brand: "VALFEX",
@@ -1611,7 +1611,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 106,
+    id: "Муфта комбинированная с Н\\Р 40х1ф белый VALFEX",
     img: muftaPPRKbNr,
     name: "Муфта комбинированная с Н\\Р 40х1ф белый VALFEX",
     brand: "VALFEX",
@@ -1625,7 +1625,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 107,
+    id: "Муфта комбинированная с Н\\Р 50х2ф белый VALFEX",
     img: muftaPPRKbNr,
     name: "Муфта комбинированная с Н\\Р 50х2ф белый VALFEX",
     brand: "VALFEX",
@@ -1639,7 +1639,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 108,
+    id: "Муфта комбинированная с Н\\Р 63х2ф белый VALFEX",
     img: muftaPPRKbNr,
     name: "Муфта комбинированная с Н\\Р 63х2ф белый VALFEX",
     brand: "VALFEX",
@@ -1655,21 +1655,21 @@ export const dataValfexSklad2 = [
 
   // Американка В\Р
   {
-    id: 109,
+    id: "Муфта комб. раз. (амер) с В\\Р 20х1\\2 белый VALFEX",
     img: muftaPPRAmrVr,
     name: "Муфта комб. раз. (амер) с В\\Р 20х1\\2 белый VALFEX",
     brand: "VALFEX",
     quantity: "200/25 шт",
     price: 148,
     unit: "шт",
-    category: "muftaKombPPR",
+    category: "muftaKombPPR", 
     categoryName: "Муфта комб ППР",
     allResidual: 0,
     residualValue: "",
     isActive: false,
   },
   {
-    id: 110,
+    id: "Муфта комб. раз. (амер) с В\\Р 20х1 белый VALFEX",
     img: muftaPPRAmrVr,
     name: "Муфта комб. раз. (амер) с В\\Р 20х1 белый VALFEX",
     brand: "VALFEX",
@@ -1683,7 +1683,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 111,
+    id: "Муфта комб. раз. (амер) с В\\Р 20х3\\4 белый VALFEX",
     img: muftaPPRAmrVr,
     name: "Муфта комб. раз. (амер) с В\\Р 20х3\\4 белый VALFEX",
     brand: "VALFEX",
@@ -1692,12 +1692,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "muftaKombPPR",
     categoryName: "Муфта комб ППР",
-    allResidual: 400,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 112,
+    id: "Муфта комб. раз. (амер) с В\\Р 25х3\\4 белый VALFEX",
     img: muftaPPRAmrVr,
     name: "Муфта комб. раз. (амер) с В\\Р 25х3\\4 белый VALFEX",
     brand: "VALFEX",
@@ -1711,7 +1711,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 113,
+    id: "Муфта комб. раз. (амер) с В\\Р 32х1 белый VALFEX",
     img: muftaPPRAmrVr,
     name: "Муфта комб. раз. (амер) с В\\Р 32х1 белый VALFEX",
     brand: "VALFEX",
@@ -1720,12 +1720,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "muftaKombPPR",
     categoryName: "Муфта комб ППР",
-    allResidual: 1360,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 114,
+    id: "Муфта комб. раз. (амер) с В\\Р 40х1 1\\4 белый VALFEX",
     img: muftaPPRAmrVr,
     name: "Муфта комб. раз. (амер) с В\\Р 40х1 1\\4 белый VALFEX",
     brand: "VALFEX",
@@ -1739,7 +1739,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 115,
+    id: "Муфта комб. раз. (амер) с В\\Р 50х2 белый VALFEX",
     img: muftaPPRAmrVr,
     name: "Муфта комб. раз. (амер) с В\\Р 50х2 белый VALFEX",
     brand: "VALFEX",
@@ -1753,7 +1753,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 116,
+    id: "Муфта комб. раз. (амер) с В\\Р 63х2 белый VALFEX",
     img: muftaPPRAmrVr,
     name: "Муфта комб. раз. (амер) с В\\Р 63х2 белый VALFEX",
     brand: "VALFEX",
@@ -1769,7 +1769,7 @@ export const dataValfexSklad2 = [
 
   // Американка Н\Р
   {
-    id: 117,
+    id: "Муфта комб. раз. (амер) с Н\\Р 20х1\\2 белый VALFEX",
     img: muftaPPRAmrNr,
     name: "Муфта комб. раз. (амер) с Н\\Р 20х1\\2 белый VALFEX",
     brand: "VALFEX",
@@ -1778,26 +1778,26 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "muftaKombPPR",
     categoryName: "Муфта комб ППР",
-    allResidual: 700,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 11777,
+    id: "Муфта комб. раз. (амер) с Н\\Р 20х3\\4 белый VALFEX",
     img: muftaPPRAmrNr,
-    name: "Муфта комб. раз. (амер) с Н\\Р 20х13\\4 белый VALFEX",
+    name: "Муфта комб. раз. (амер) с Н\\Р 20х3\\4 белый VALFEX",
     brand: "VALFEX",
     quantity: "175/25 шт",
     price: 175,
     unit: "шт",
     category: "muftaKombPPR",
     categoryName: "Муфта комб ППР",
-    allResidual: 650,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 118,
+    id: "Муфта комб. раз. (амер) с Н\\Р 20х1 белый VALFEX",
     img: muftaPPRAmrNr,
     name: "Муфта комб. раз. (амер) с Н\\Р 20х1 белый VALFEX",
     brand: "VALFEX",
@@ -1811,7 +1811,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 119,
+    id: "Муфта комб. раз. (амер) с Н\\Р 25х1 белый VALFEX",
     img: muftaPPRAmrNr,
     name: "Муфта комб. раз. (амер) с Н\\Р 25х1 белый VALFEX",
     brand: "VALFEX",
@@ -1825,7 +1825,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 120,
+    id: "Муфта комб. раз. (амер) с Н\\Р 25х3\\4 белый VALFEX",
     img: muftaPPRAmrNr,
     name: "Муфта комб. раз. (амер) с Н\\Р 25х3\\4 белый VALFEX",
     brand: "VALFEX",
@@ -1834,12 +1834,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "muftaKombPPR",
     categoryName: "Муфта комб ППР",
-    allResidual: 425,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 121,
+    id: "Муфта комб. раз. (амер) с Н\\Р 32х1 белый VALFEX",
     img: muftaPPRAmrNr,
     name: "Муфта комб. раз. (амер) с Н\\Р 32х1 белый VALFEX",
     brand: "VALFEX",
@@ -1848,12 +1848,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "muftaKombPPR",
     categoryName: "Муфта комб ППР",
-    allResidual: 840,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 122,
+    id: "Муфта комб. раз. (амер) с Н\\Р 40х1 1\\4 белый VALFEX",
     img: muftaPPRAmrNr,
     name: "Муфта комб. раз. (амер) с Н\\Р 40х1 1\\4 белый VALFEX",
     brand: "VALFEX",
@@ -1867,7 +1867,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 123,
+    id: "Муфта комб. раз. (амер) с Н\\Р 50х2 белый VALFEX",
     img: muftaPPRAmrNr,
     name: "Муфта комб. раз. (амер) с Н\\Р 50х2 белый VALFEX",
     brand: "VALFEX",
@@ -1881,7 +1881,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 124,
+    id: "Муфта комб. раз. (амер) с Н\\Р 63х2 белый VALFEX",
     img: muftaPPRAmrNr,
     name: "Муфта комб. раз. (амер) с Н\\Р 63х2 белый VALFEX",
     brand: "VALFEX",
@@ -1899,7 +1899,7 @@ export const dataValfexSklad2 = [
   // 7. ugolKrepPPR — Угольник с креплением + Шаблон
   // ═══════════════════════════════════════════════════════════
   {
-    id: 125,
+    id: "Угольник с креплением В\\Р 20х1\\2 белый VALFEX",
     img: ugolVrRTP,
     name: "Угольник с креплением В\\Р 20х1\\2 белый VALFEX",
     brand: "VALFEX",
@@ -1913,7 +1913,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 126,
+    id: "Угольник с креплением Н\\Р 20х1\\2 белый VALFEX",
     img: ugolNrRTP,
     name: "Угольник с креплением Н\\Р 20х1\\2 белый VALFEX",
     brand: "VALFEX",
@@ -1927,7 +1927,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 127,
+    id:  "Угольник с креплением Н\\Р 20х3\\4 белый VALFEX",
     img: ugolNrRTP,
     name: "Угольник с креплением Н\\Р 20х3\\4 белый VALFEX",
     brand: "VALFEX",
@@ -1941,7 +1941,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 128,
+    id: "Угольник с креплением Н\\Р 25х1\\2 белый VALFEX",
     img: ugolNrRTP,
     name: "Угольник с креплением Н\\Р 25х1\\2 белый VALFEX",
     brand: "VALFEX",
@@ -1955,7 +1955,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 129,
+    id: "Угольник без крепления Н\\Р 20х1\\2 белый VALFEX",
     img: ugolNrRTP,
     name: "Угольник без крепления Н\\Р 20х1\\2 белый VALFEX",
     brand: "VALFEX",
@@ -1969,7 +1969,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 130,
+    id: "Комплект настенный для смес. В\\Р 20х1\\2 VALFEX",
     img: shablonVr,
     name: "Комплект настенный для смес. В\\Р 20х1\\2 VALFEX",
     brand: "VALFEX",
@@ -1983,7 +1983,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 131,
+    id: "Комплект настенный для смес. В\\Р 25х1\\2 VALFEX",
     img: shablonVr,
     name: "Комплект настенный для смес. В\\Р 25х1\\2 VALFEX",
     brand: "VALFEX",
@@ -1997,7 +1997,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 132,
+    id: "Комплект настенный для смес. Н\\Р 20х3\\4 VALFEX",
     img: shablonNr,
     name: "Комплект настенный для смес. Н\\Р 20х3\\4 VALFEX",
     brand: "VALFEX",
@@ -2011,7 +2011,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 133,
+    id: "Комплект настенный для смес. Н\\Р 25х1\\2 VALFEX",
     img: shablonNr,
     name: "Комплект настенный для смес. Н\\Р 25х1\\2 VALFEX",
     brand: "VALFEX",
@@ -2029,7 +2029,7 @@ export const dataValfexSklad2 = [
   // 8. drugoyPPR — Прочие (Опора, Обводное колено, Заглушка, Обратный клапан)
   // ═══════════════════════════════════════════════════════════
   {
-    id: 134,
+    id: "Опора с защелкой 20ф белый VALFEX",
     img: oporaPPR,
     name: "Опора с защелкой 20ф белый VALFEX",
     brand: "VALFEX",
@@ -2043,7 +2043,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 135,
+    id:  "Опора с защелкой 25ф белый VALFEX",
     img: oporaPPR,
     name: "Опора с защелкой 25ф белый VALFEX",
     brand: "VALFEX",
@@ -2052,12 +2052,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "drugoyPPR",
     categoryName: "Другой ППР",
-    allResidual: 4000,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 136,
+    id: "Опора с защелкой 32ф белый VALFEX",
     img: oporaPPR,
     name: "Опора с защелкой 32ф белый VALFEX",
     brand: "VALFEX",
@@ -2071,7 +2071,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 137,
+    id: "Опора с защелкой 40ф белый VALFEX",
     img: oporaPPR,
     name: "Опора с защелкой 40ф белый VALFEX",
     brand: "VALFEX",
@@ -2085,7 +2085,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 92,
+    id:  "Фильтр сетчатый ВН\\ВН 20х1\\2 белый VALFEX",
     img: filterPPR,
     name: "Фильтр сетчатый ВН\\ВН 20х1\\2 белый VALFEX",
     brand: "VALFEX",
@@ -2099,7 +2099,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 93,
+    id: "Фильтр сетчатый ВН\\ВН 25х3\\4 белый VALFEX",
     img: filterPPR,
     name: "Фильтр сетчатый ВН\\ВН 25х3\\4 белый VALFEX",
     brand: "VALFEX",
@@ -2113,7 +2113,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 94,
+    id: "Фильтр сетчатый ВН\\ВН 32х1 белый VALFEX",
     img: filterPPR,
     name: "Фильтр сетчатый ВН\\ВН 32х1 белый VALFEX",
     brand: "VALFEX",
@@ -2127,7 +2127,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 138,
+    id: "Обводное колено с муфтой 20ф белый VALFEX",
     img: mostikPPR,
     name: "Обводное колено с муфтой 20ф белый VALFEX",
     brand: "VALFEX",
@@ -2136,12 +2136,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "drugoyPPR",
     categoryName: "Другой ППР",
-    allResidual: 7000,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 139,
+    id:  "Обводное колено с муфтой 25ф белый VALFEX",
     img: mostikPPR,
     name: "Обводное колено с муфтой 25ф белый VALFEX",
     brand: "VALFEX",
@@ -2150,12 +2150,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "drugoyPPR",
     categoryName: "Другой ППР",
-    allResidual: 6000,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 140,
+    id: "Обводное колено с муфтой 32ф белый VALFEX",
     img: mostikPPR,
     name: "Обводное колено с муфтой 32ф белый VALFEX",
     brand: "VALFEX",
@@ -2164,12 +2164,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "drugoyPPR",
     categoryName: "Другой ППР",
-    allResidual: 700,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 141,
+    id: "Заглушка 20ф белый VALFEX",
     img: zagulushkaPPR,
     name: "Заглушка 20ф белый VALFEX",
     brand: "VALFEX",
@@ -2178,12 +2178,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "drugoyPPR",
     categoryName: "Другой ППР",
-    allResidual: 7500,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 142,
+    id: "Заглушка 25ф белый VALFEX",
     img: zagulushkaPPR,
     name: "Заглушка 25ф белый VALFEX",
     brand: "VALFEX",
@@ -2192,12 +2192,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "drugoyPPR",
     categoryName: "Другой ППР",
-    allResidual: 4500,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 143,
+    id:  "Заглушка 32ф белый VALFEX",
     img: zagulushkaPPR,
     name: "Заглушка 32ф белый VALFEX",
     brand: "VALFEX",
@@ -2211,7 +2211,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 144,
+    id: "Заглушка 40ф белый VALFEX",
     img: zagulushkaPPR,
     name: "Заглушка 40ф белый VALFEX",
     brand: "VALFEX",
@@ -2225,7 +2225,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 145,
+    id: "Заглушка 50ф белый VALFEX",
     img: zagulushkaPPR,
     name: "Заглушка 50ф белый VALFEX",
     brand: "VALFEX",
@@ -2239,7 +2239,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 146,
+    id: "Заглушка 63ф белый VALFEX",
     img: zagulushkaPPR,
     name: "Заглушка 63ф белый VALFEX",
     brand: "VALFEX",
@@ -2253,7 +2253,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 147,
+    id: "Обратный клапан 20ф VALFEX",
     img: obratniKlapn,
     name: "Обратный клапан 20ф VALFEX",
     brand: "VALFEX",
@@ -2267,7 +2267,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 148,
+    id: "Обратный клапан 25ф VALFEX",
     img: obratniKlapn,
     name: "Обратный клапан 25ф VALFEX",
     brand: "VALFEX",
@@ -2281,7 +2281,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 149,
+    id: "Обратный клапан 32ф VALFEX",
     img: obratniKlapn,
     name: "Обратный клапан 32ф VALFEX",
     brand: "VALFEX",
@@ -2299,7 +2299,7 @@ export const dataValfexSklad2 = [
   // 9. trubaPERT — Труба PE-RT + демпферная лента + подложка
   // ═══════════════════════════════════════════════════════════
   {
-    id: 150,
+    id: "Труба PE-RT 16х2.0 (100м) красный VALFEX",
     img: toplipolRTP,
     name: "Труба PE-RT 16х2.0 (100м) красный VALFEX",
     brand: "VALFEX",
@@ -2313,7 +2313,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 151,
+    id: "Труба PE-RT 16х2.0 (200м) красный VALFEX",
     img: toplipolRTP,
     name: "Труба PE-RT 16х2.0 (200м) красный VALFEX",
     brand: "VALFEX",
@@ -2327,7 +2327,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 152,
+    id: "Труба PE-RT 20х2.0 (200м) красный VALFEX",
     img: toplipolRTP,
     name: "Труба PE-RT 20х2.0 (200м) красный VALFEX",
     brand: "VALFEX",
@@ -2341,7 +2341,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 153,
+    id: "Труба PE-RT 16х2.0 (400м) красный VALFEX",
     img: toplipolRTP,
     name: "Труба PE-RT 16х2.0 (400м) красный VALFEX",
     brand: "VALFEX",
@@ -2355,7 +2355,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 154,
+    id: "Труба PE-RT 16х2.0 (600м) красный VALFEX",
     img: toplipolRTP,
     name: "Труба PE-RT 16х2.0 (600м) красный VALFEX",
     brand: "VALFEX",
@@ -2369,7 +2369,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 155,
+    id: "Демпферная лента 100х8мм (25пог.м) VALFEX",
     img: lenta,
     name: "Демпферная лента 100х8мм (25пог.м) VALFEX",
     brand: "VALFEX",
@@ -2378,12 +2378,12 @@ export const dataValfexSklad2 = [
     unit: "рул",
     category: "trubaPERT",
     categoryName: "Труба PERT",
-    allResidual: 660,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 156,
+    id: "Подложка для теплого пола 3 мм VALFEX (1рулон/30м.кв)",
     img: falga,
     name: "Подложка для теплого пола 3 мм VALFEX (1рулон/30м.кв)",
     brand: "VALFEX",
@@ -2392,13 +2392,13 @@ export const dataValfexSklad2 = [
     unit: "рул",
     category: "trubaPERT",
     categoryName: "Труба PERT",
-    allResidual: 279,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
 // vtulka 
   {
-    id: 1492323,
+    id: "Втулка защитная синий  16, 20 VALFEX",
     img: vtulka,
     name: "Втулка защитная синий  16, 20 VALFEX",
     brand: "VALFEX",
@@ -2407,13 +2407,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "trubaPERT",
     categoryName: "Труба PERT",
-    allResidual: 3000,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
-
   {
-    id: 1492324,
+    id: "Втулка защитная красный  16, 20 VALFEX",
     img: vtulka,
     name: "Втулка защитная красный  16, 20 VALFEX",
     brand: "VALFEX",
@@ -2422,12 +2421,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "trubaPERT",
     categoryName: "Труба PERT",
-    allResidual: 3000,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 1492325,
+    id: "Набор цветных удлиненных заглушек 1/2 PPR VALFEX",
     img: vtulka,
     name: "Набор цветных удлиненных заглушек 1/2 PPR VALFEX",
     brand: "VALFEX",
@@ -2442,7 +2441,7 @@ export const dataValfexSklad2 = [
   },
   // . teplonos — Теплоноситель
   {
-    id: 272,
+    id: "Теплоноситель на основе этиленгликоля (-65 концентрат) 10 кг VALFEX",
     img: teplonasitel,
     name: "Теплоноситель на основе этиленгликоля (-65 концентрат) 10 кг VALFEX",
     brand: "VALFEX",
@@ -2456,7 +2455,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 273,
+    id: "Теплоноситель на основе этиленгликоля (-65 концентрат) 20 кг VALFEX",
     img: teplonasitel,
     name: "Теплоноситель на основе этиленгликоля (-65 концентрат) 20 кг VALFEX",
     brand: "VALFEX",
@@ -2470,7 +2469,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 274,
+    id: "Теплоноситель на основе этиленгликоля (-65 концентрат) 30 кг VALFEX",
     img: teplonasitel,
     name: "Теплоноситель на основе этиленгликоля (-65 концентрат) 30 кг VALFEX",
     brand: "VALFEX",
@@ -2491,7 +2490,7 @@ export const dataValfexSklad2 = [
   // 10. trubaVK — Труба канализационная внутренняя
   // ═══════════════════════════════════════════════════════════
   {
-    id: 157,
+    id: "Труба BASE для В\\К L=0,25м ф50х1,8 серый VALFEX",
     img: trubaVkValfex,
     name: "Труба BASE для В\\К L=0,25м ф50х1,8 серый VALFEX",
     brand: "VALFEX",
@@ -2505,7 +2504,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 158,
+    id: "Труба BASE для В\\К L=0,5м ф50х1,8 серый VALFEX",
     img: trubaVkValfex,
     name: "Труба BASE для В\\К L=0,5м ф50х1,8 серый VALFEX",
     brand: "VALFEX",
@@ -2514,12 +2513,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "trubaVK",
     categoryName: "Труба ВК",
-    allResidual: 560,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 159,
+    id:  "Труба BASE для В\\К L=1м ф50х1,8 серый VALFEX",
     img: trubaVkValfex,
     name: "Труба BASE для В\\К L=1м ф50х1,8 серый VALFEX",
     brand: "VALFEX",
@@ -2533,7 +2532,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 160,
+    id: "Труба BASE для В\\К L=2м ф50х1,8 серый VALFEX",
     img: trubaVkValfex,
     name: "Труба BASE для В\\К L=2м ф50х1,8 серый VALFEX",
     brand: "VALFEX",
@@ -2547,7 +2546,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 161,
+    id: "Труба BASE для В\\К L=3м ф50х1,8 серый VALFEX",
     img: trubaVkValfex,
     name: "Труба BASE для В\\К L=3м ф50х1,8 серый VALFEX",
     brand: "VALFEX",
@@ -2561,7 +2560,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 162,
+    id: "Труба BASE для В\\К L=0,25м ф76х1,9 серый VALFEX",
     img: trubaVkValfex,
     name: "Труба BASE для В\\К L=0,25м ф76х1,9 серый VALFEX",
     brand: "VALFEX",
@@ -2575,7 +2574,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 163,
+    id: "Труба BASE для В\\К L=0,5м ф76х1,9 серый VALFEX",
     img: trubaVkValfex,
     name: "Труба BASE для В\\К L=0,5м ф76х1,9 серый VALFEX",
     brand: "VALFEX",
@@ -2589,7 +2588,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 164,
+    id: "Труба BASE для В\\К L=1м ф76х1,9 серый VALFEX",
     img: trubaVkValfex,
     name: "Труба BASE для В\\К L=1м ф76х1,9 серый VALFEX",
     brand: "VALFEX",
@@ -2603,7 +2602,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 165,
+    id: "Труба BASE для В\\К L=2м ф76х1,9 серый VALFEX",
     img: trubaVkValfex,
     name: "Труба BASE для В\\К L=2м ф76х1,9 серый VALFEX",
     brand: "VALFEX",
@@ -2617,7 +2616,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 166,
+    id: "Труба BASE для В\\К L=3м ф76х1,9 серый VALFEX",
     img: trubaVkValfex,
     name: "Труба BASE для В\\К L=3м ф76х1,9 серый VALFEX",
     brand: "VALFEX",
@@ -2626,12 +2625,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "trubaVK",
     categoryName: "Труба ВК",
-    allResidual: 70,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 167,
+    id: "Труба BASE для В\\К L=0,25м ф100х2,7 серый VALFEX",
     img: trubaVkRTP,
     name: "Труба BASE для В\\К L=0,25м ф100х2,7 серый VALFEX",
     brand: "VALFEX",
@@ -2645,7 +2644,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 168,
+    id: "Труба BASE для В\\К L=0,5м ф100х2,7 серый VALFEX",
     img: trubaVkRTP,
     name: "Труба BASE для В\\К L=0,5м ф100х2,7 серый VALFEX",
     brand: "VALFEX",
@@ -2659,7 +2658,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 169,
+    id: "Труба BASE для В\\К L=1м ф100х2,7 серый VALFEX",
     img: trubaVkRTP,
     name: "Труба BASE для В\\К L=1м ф100х2,7 серый VALFEX",
     brand: "VALFEX",
@@ -2673,7 +2672,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 170,
+    id: "Труба BASE для В\\К L=2м ф100х2,7 серый VALFEX",
     img: trubaVkRTP,
     name: "Труба BASE для В\\К L=2м ф100х2,7 серый VALFEX",
     brand: "VALFEX",
@@ -2682,12 +2681,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "trubaVK",
     categoryName: "Труба ВК",
-    allResidual: 130,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 171,
+    id: "Труба BASE для В\\К L=3м ф100х2,7 серый VALFEX",
     img: trubaVkRTP,
     name: "Труба BASE для В\\К L=3м ф100х2,7 серый VALFEX",
     brand: "VALFEX",
@@ -2705,7 +2704,7 @@ export const dataValfexSklad2 = [
   // 11. trubaNK — Труба канализационная наружная
   // ═══════════════════════════════════════════════════════════
   {
-    id: 172,
+    id: "Труба BASE для Н\\К L=0,5м ф100х3,4 рыжый VALFEX",
     img: trubaNrRTP,
     name: "Труба BASE для Н\\К L=0,5м ф100х3,4 рыжый VALFEX",
     brand: "VALFEX",
@@ -2719,7 +2718,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 173,
+    id: "Труба BASE для Н\\К L=1м ф100х3,4 рыжый VALFEX",
     img: trubaNrRTP,
     name: "Труба BASE для Н\\К L=1м ф100х3,4 рыжый VALFEX",
     brand: "VALFEX",
@@ -2728,12 +2727,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "trubaNK",
     categoryName: "Труба НК",
-    allResidual: 380,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 174,
+    id: "Труба BASE для Н\\К L=2м ф100х3,4 рыжый VALFEX",
     img: trubaNrRTP,
     name: "Труба BASE для Н\\К L=2м ф100х3,4 рыжый VALFEX",
     brand: "VALFEX",
@@ -2747,7 +2746,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 175,
+    id: "Труба BASE для Н\\К L=3м ф100х3,4 рыжый VALFEX",
     img: trubaNrRTP,
     name: "Труба BASE для Н\\К L=3м ф100х3,4 рыжый VALFEX",
     brand: "VALFEX",
@@ -2756,12 +2755,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "trubaNK",
     categoryName: "Труба НК",
-    allResidual: 290,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 176,
+    id:  "Труба BASE для Н\\К L=0,5м ф160х4,6 рыжый VALFEX",
     img: trubaNrRTP,
     name: "Труба BASE для Н\\К L=0,5м ф160х4,6 рыжый VALFEX",
     brand: "VALFEX",
@@ -2775,7 +2774,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 177,
+    id: "Труба BASE для Н\\К L=1м ф160х4,6 рыжый VALFEX",
     img: trubaNrRTP,
     name: "Труба BASE для Н\\К L=1м ф160х4,6 рыжый VALFEX",
     brand: "VALFEX",
@@ -2789,7 +2788,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 178,
+    id:  "Труба BASE для Н\\К L=2м ф160х4,6 рыжый VALFEX",
     img: trubaNrRTP,
     name: "Труба BASE для Н\\К L=2м ф160х4,6 рыжый VALFEX",
     brand: "VALFEX",
@@ -2803,7 +2802,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 179,
+    id: "Труба BASE для Н\\К L=3м ф160х4,6 рыжый VALFEX",
     img: trubaNrRTP,
     name: "Труба BASE для Н\\К L=3м ф160х4,6 рыжый VALFEX",
     brand: "VALFEX",
@@ -2823,7 +2822,7 @@ export const dataValfexSklad2 = [
 
   // otvod vk
   {
-    id: 180,
+    id:  "Отвод 87° 50ф серый VALFEX",
     img: otvod5087,
     name: "Отвод 87° 50ф серый VALFEX",
     brand: "VALFEX",
@@ -2837,7 +2836,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 181,
+    id: "Отвод 87° 75ф серый VALFEX",
     img: otvod7587,
     name: "Отвод 87° 75ф серый VALFEX",
     brand: "VALFEX",
@@ -2851,7 +2850,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 182,
+    id: "Отвод 87° 110ф серый VALFEX",
     img: otvod11087,
     name: "Отвод 87° 110ф серый VALFEX",
     brand: "VALFEX",
@@ -2860,12 +2859,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "fitingVK",
     categoryName: "Фитинги ВК",
-    allResidual: 455,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 183,
+    id: "Отвод 45° 50ф серый VALFEX",
     img: otvod5045,
     name: "Отвод 45° 50ф серый VALFEX",
     brand: "VALFEX",
@@ -2879,7 +2878,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 184,
+    id: "Отвод 45° 75ф серый VALFEX",
     img: otvod7545,
     name: "Отвод 45° 75ф серый VALFEX",
     brand: "VALFEX",
@@ -2893,7 +2892,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 185,
+    id: "Отвод 45° 110ф серый VALFEX",
     img: otvod11045,
     name: "Отвод 45° 110ф серый VALFEX",
     brand: "VALFEX",
@@ -2907,7 +2906,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 186,
+    id: "Отвод 15° 110ф серый VALFEX",
     img: otvod11015,
     name: "Отвод 15° 110ф серый VALFEX",
     brand: "VALFEX",
@@ -2921,7 +2920,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 18787878787,
+    id: "Отвод 30° 110ф серый VALFEX",
     img: otvod11030,
     name: "Отвод 30° 110ф серый VALFEX",
     brand: "VALFEX",
@@ -2936,7 +2935,7 @@ export const dataValfexSklad2 = [
   },
   // mufta vk
   {
-    id: 188,
+    id: "Муфта двухраструбная для ВК 50ф серый VALFEX",
     img: muftaVk75,
     name: "Муфта двухраструбная для ВК 50ф серый VALFEX",
     brand: "VALFEX",
@@ -2945,12 +2944,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "fitingVK",
     categoryName: "Фитинги ВК",
-    allResidual: 1200,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 189,
+    id: "Муфта двухраструбная для ВК 75ф серый VALFEX",
     img: muftaVk75,
     name: "Муфта двухраструбная для ВК 75ф серый VALFEX",
     brand: "VALFEX",
@@ -2964,7 +2963,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 190,
+    id: "Муфта двухраструбная для ВК 110ф серый VALFEX",
     img: muftaVk,
     name: "Муфта двухраструбная для ВК 110ф серый VALFEX",
     brand: "VALFEX",
@@ -2979,7 +2978,7 @@ export const dataValfexSklad2 = [
   },
   // traynik vk
   {
-    id: 191,
+    id: "Тройник 50\\50ф серый VALFEX",
     img: traynikVk505087,
     name: "Тройник 50\\50ф серый VALFEX",
     brand: "VALFEX",
@@ -2988,12 +2987,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "fitingVK",
     categoryName: "Фитинги ВК",
-    allResidual: 1700,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 192,
+    id: "Тройник 75\\75ф серый VALFEX",
     img: traynik757587,
     name: "Тройник 75\\75ф серый VALFEX",
     brand: "VALFEX",
@@ -3007,7 +3006,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 193,
+    id: "Тройник 75\\50ф серый VALFEX",
     img: traynik757587,
     name: "Тройник 75\\50ф серый VALFEX",
     brand: "VALFEX",
@@ -3021,7 +3020,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 194,
+    id: "Тройник 110\\50ф серый VALFEX",
     img: traynik1105087,
     name: "Тройник 110\\50ф серый VALFEX",
     brand: "VALFEX",
@@ -3030,12 +3029,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "fitingVK",
     categoryName: "Фитинги ВК",
-    allResidual: 540,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 195,
+    id: "Тройник 110\\75ф VALFEX",
     img: traynik1107545,
     name: "Тройник 110\\75ф VALFEX",
     brand: "VALFEX",
@@ -3044,12 +3043,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "fitingVK",
     categoryName: "Фитинги ВК",
-    allResidual: 270,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 196,
+    id: "Тройник 110\\110ф серый VALFEX",
     img: traynik11011087,
     name: "Тройник 110\\110ф серый VALFEX",
     brand: "VALFEX",
@@ -3058,12 +3057,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "fitingVK",
     categoryName: "Фитинги ВК",
-    allResidual: 498,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 197,
+    id: "Тройник 45° 50\\50ф серый VALFEX",
     img: traynikVk505045,
     name: "Тройник 45° 50\\50ф серый VALFEX",
     brand: "VALFEX",
@@ -3077,7 +3076,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 198,
+    id: "Тройник 45° 75\\75ф серый VALFEX",
     img: traynik757545,
     name: "Тройник 45° 75\\75ф серый VALFEX",
     brand: "VALFEX",
@@ -3091,7 +3090,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 199,
+    id:  "Тройник 45° 75\\50ф серый VALFEX",
     img: traynik757545,
     name: "Тройник 45° 75\\50ф серый VALFEX",
     brand: "VALFEX",
@@ -3105,7 +3104,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 200,
+    id: "Тройник 45° 110\\50ф серый VALFEX",
     img: traynik1105045,
     name: "Тройник 45° 110\\50ф серый VALFEX",
     brand: "VALFEX",
@@ -3114,12 +3113,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "fitingVK",
     categoryName: "Фитинги ВК",
-    allResidual: 60,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 201,
+    id: "Тройник 45° 110\\75ф VALFEX",
     img: traynik1107545,
     name: "Тройник 45° 110\\75ф VALFEX",
     brand: "VALFEX",
@@ -3133,7 +3132,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 202,
+    id: "Тройник 45° 110\\110ф серый VALFEX",
     img: traynik11011045,
     name: "Тройник 45° 110\\110ф серый VALFEX",
     brand: "VALFEX",
@@ -3142,13 +3141,13 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "fitingVK",
     categoryName: "Фитинги ВК",
-    allResidual: 360,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   // peraxod vk
   {
-    id: 203,
+    id: "Редукция 76\\50ф серый VALFEX",
     img: reduksiya7550,
     name: "Редукция 76\\50ф серый VALFEX",
     brand: "VALFEX",
@@ -3162,7 +3161,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 204,
+    id: "Редукция 110\\50ф серый VALFEX",
     img: reduksiya11050,
     name: "Редукция 110\\50ф серый VALFEX",
     brand: "VALFEX",
@@ -3171,12 +3170,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "fitingVK",
     categoryName: "Фитинги ВК",
-    allResidual: 650,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 2044444,
+    id: "Редукция короткая 110\\50ф серый VALFEX",
     img: reduksiya11050,
     name: "Редукция короткая 110\\50ф серый VALFEX",
     brand: "VALFEX",
@@ -3185,12 +3184,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "fitingVK",
     categoryName: "Фитинги ВК",
-    allResidual: 300,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 205,
+    id: "Редукция 110\\75ф серый VALFEX",
     img: reduksiya11050,
     name: "Редукция 110\\75ф серый VALFEX",
     brand: "VALFEX",
@@ -3199,12 +3198,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "fitingVK",
     categoryName: "Фитинги ВК",
-    allResidual: 480,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 206,
+    id: "Переход с чугуна на пластик 110х124 VALFEX",
     img: perehodChu,
     name: "Переход с чугуна на пластик 110х124 VALFEX",
     brand: "VALFEX",
@@ -3219,7 +3218,7 @@ export const dataValfexSklad2 = [
   },
   // zont vk
   {
-    id: 207,
+    id: "Зонт 50ф серый VALFEX",
     img: zont50,
     name: "Зонт 50ф серый VALFEX",
     brand: "VALFEX",
@@ -3233,7 +3232,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 208,
+    id: "Зонт 110ф серый VALFEX",
     img: zont110,
     name: "Зонт 110ф серый VALFEX",
     brand: "VALFEX",
@@ -3248,7 +3247,7 @@ export const dataValfexSklad2 = [
   },
   // zagulishka vk
   {
-    id: 209,
+    id: "Заглушка 50ф серый VALFEX",
     img: zagulushkaVk,
     name: "Заглушка 50ф серый VALFEX",
     brand: "VALFEX",
@@ -3262,7 +3261,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 210,
+    id: "Заглушка 76ф серый VALFEX",
     img: zagulushkaVk,
     name: "Заглушка 76ф серый VALFEX",
     brand: "VALFEX",
@@ -3271,12 +3270,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "fitingVK",
     categoryName: "Фитинги ВК",
-    allResidual: 400,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 211,
+    id: "Заглушка 110ф серый VALFEX",
     img: zagulushkaVk,
     name: "Заглушка 110ф серый VALFEX",
     brand: "VALFEX",
@@ -3285,14 +3284,14 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "fitingVK",
     categoryName: "Фитинги ВК",
-    allResidual: 700,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
 
   // klips vk
   {
-    id: 212,
+    id: "Хомут с защелкой 50ф серый VALFEX",
     img: klipsVk,
     name: "Хомут с защелкой 50ф серый VALFEX",
     brand: "VALFEX",
@@ -3306,7 +3305,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 213,
+    id: "Хомут с защелкой 76ф серый VALFEX",
     img: klipsVk,
     name: "Хомут с защелкой 76ф серый VALFEX",
     brand: "VALFEX",
@@ -3320,7 +3319,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 214,
+    id: "Хомут с защелкой 110ф серый VALFEX",
     img: klipsVk,
     name: "Хомут с защелкой 110ф серый VALFEX",
     brand: "VALFEX",
@@ -3336,7 +3335,7 @@ export const dataValfexSklad2 = [
 
   // revizya
   {
-    id: 215,
+    id: "Ревизия с крышкой 50ф серый VALFEX",
     img: reviziyaVk,
     name: "Ревизия с крышкой 50ф серый VALFEX",
     brand: "VALFEX",
@@ -3350,7 +3349,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 216,
+    id: "Ревизия с крышкой 75ф серый VALFEX",
     img: reviziyaVk,
     name: "Ревизия с крышкой 75ф серый VALFEX",
     brand: "VALFEX",
@@ -3359,12 +3358,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "fitingVK",
     categoryName: "Фитинги ВК",
-    allResidual: 125,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 217,
+    id: "Ревизия с крышкой 110ф серый VALFEX",
     img: reviziyaVk,
     name: "Ревизия с крышкой 110ф серый VALFEX",
     brand: "VALFEX",
@@ -3373,30 +3372,30 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "fitingVK",
     categoryName: "Фитинги ВК",
-    allResidual: 875,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
 
   // patrubka 
   {
-    id: 151,
+    id: "Потрубок компенсационный ВК ПП 110х87 К,серый Valfex",
     img: patrubka110,
     name: "Потрубок компенсационный ВК ПП 110х87 К,серый Valfex",
     brand: "Vlafex",
     quantity: "36 шт",
-    price: 110,//praysi o'zgarmadi tekshirilsin 
-    allResidual: 525,
+    price: 110,
+    allResidual: 0,
     residualValue: "",
     unit: "шт",
-    isActive: true,
+    isActive: false,
     category: "fitingVK",
     categoryName: "Фитинги ВК",
   },
 
   // chetvertak i krestavina vk
   {
-    id: 218,
+    id: "Крестовина одноплоскостная 110\\110\\50\\ 87° лев. VALFEX",
     img: chetvertak11050lev,
     name: "Крестовина одноплоскостная 110\\110\\50\\ 87° лев. VALFEX",
     brand: "VALFEX",
@@ -3410,7 +3409,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 219,
+    id: "Крестовина одноплоскостная 110\\110\\50\\ 87° прав. VALFEX",
     img: chetvertak11050prv,
     name: "Крестовина одноплоскостная 110\\110\\50\\ 87° прав. VALFEX",
     brand: "VALFEX",
@@ -3424,7 +3423,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 220,
+    id: "Крестовина одноплоскостная 110\\110\\50\\ 87° серый VALFEX",
     img: kres,
     name: "Крестовина одноплоскостная 110\\110\\50\\ 87° серый VALFEX",
     brand: "VALFEX",
@@ -3438,7 +3437,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 221,
+    id: "Крестовина одноплоскостная 110\\50\\50\\ 87° серый VALFEX",
     img: kres11050,
     name: "Крестовина одноплоскостная 110\\50\\50\\ 87° серый VALFEX",
     brand: "VALFEX",
@@ -3447,12 +3446,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "fitingVK",
     categoryName: "Фитинги ВК",
-    allResidual: 175,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 222,
+    id: "Крестовина одноплоскостная 110\\50\\50\\ 45° серый VALFEX",
     img: kres1105045,
     name: "Крестовина одноплоскостная 110\\50\\50\\ 45° серый VALFEX",
     brand: "VALFEX",
@@ -3461,12 +3460,12 @@ export const dataValfexSklad2 = [
     unit: "шт",
     category: "fitingVK",
     categoryName: "Фитинги ВК",
-    allResidual: 150,
+    allResidual: 0,
     residualValue: "",
-    isActive: true,
+    isActive: false,
   },
   {
-    id: 223,
+    id: "Крестовина одноплоскостная 110\\110\\110\\ 87° серый VALFEX",
     img: kres,
     name: "Крестовина одноплоскостная 110\\110\\110\\ 87° серый VALFEX",
     brand: "VALFEX",
@@ -3480,7 +3479,7 @@ export const dataValfexSklad2 = [
     isActive: false,
   },
   {
-    id: 224,
+    id: "Крестовина одноплоскостная 110\\110\\110\\ 45° серый VALFEX",
     img: kres45,
     name: "Крестовина одноплоскостная 110\\110\\110\\ 45° серый VALFEX",
     brand: "VALFEX",
