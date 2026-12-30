@@ -5,14 +5,16 @@ import { useOrderStoreSklad2 } from "@/stores/useOrderStoreSklad2.js"
 // sklad adir
 import { allDataRTPAdir } from "@/constants/data/sklad-adir/data-rtp";
 import { allDataValfexAdir } from "@/constants/data/sklad-adir/data-valfex";
+import {allDataBareonAdir} from "@/constants/data/sklad-adir/data-bareon.js";
 
 const store = useOrderStoreSklad2()
-const allProducts = [...allDataRTPAdir, ...allDataValfexAdir]
+const allProducts = [...allDataRTPAdir, ...allDataValfexAdir, ...allDataBareonAdir]
 
 const brands = [
   { label: "Все", value: "all" },
   { label: "RTP",   value: "RTP" },
   { label: "VALFEX",value: "VALFEX" },
+  { label: "BAREON",value: "BAREON" },
 ]
 
 const categories = computed(() => {

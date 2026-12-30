@@ -19,6 +19,9 @@ const propsDate = {
       <router-link to="/sklad-adir/valfex">
       <img :src="VALFEX" alt="Valfex logo">
       </router-link>
+      <router-link to="/sklad-adir/bareon">
+      <img :src="RTP" alt="Bareon logo">
+      </router-link>
     </nav>
     <router-view></router-view>
   </div>

@@ -293,7 +293,6 @@ export const dataRTPSklad1 = [
     residualValue: "",
     isActive: false,
   },
-
   {
     id: "Труба армированная алюминием 32х5.4 RTP",
     img: trubaRtp,
@@ -1131,7 +1130,6 @@ export const dataRTPSklad1 = [
     residualValue: "",
     isActive: false,
   },
-
   {
     id: "Кран шаровой для радиатора PPR прямой 20х1\\2ф PN25 белый RTP",
     img: kranPPRRdPr,

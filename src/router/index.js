@@ -15,6 +15,7 @@ import ProductRTP from "@/views/products/rtp/index.vue"
 import ProductValfe from "@/views/products/valfex/index.vue"
 import AdirRTP from "@/views/sklad-adir/rtp.vue"
 import AdirValfex from "@/views/sklad-adir/valfex.vue"
+import AdirBareon from "@/views/sklad-adir/bareon.vue"
 import Sklad1RTP from "@/views/sklad1/rtp.vue"
 import Sklad1Valfex from "@/views/sklad1/valfex.vue"
 import Sklad2RTP from "@/views/sklad2/rtp.vue"  
@@ -82,6 +83,11 @@ const router = createRouter({
           path: "valfex",
           name: "adir-valfex",
           component: AdirValfex,
+        },
+        {
+          path: "bareon",
+          name: "adir-bareon",
+          component: AdirBareon,
         },
       ]
     },
