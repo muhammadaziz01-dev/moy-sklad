@@ -34,6 +34,9 @@
         <div class="dashboard--navbar__item" @click="selectBrand('VALFEX')">
           <img :src="VALFEX" alt="Valfex logo" />
         </div>
+        <div class="dashboard--navbar__item" @click="selectBrand('BAREON')">
+          <img :src="BAREON" alt="BAREON logo" />
+        </div>
       </nav>
     </template>
 
@@ -99,6 +102,7 @@
 import { ref, computed } from "vue";
 import RTP from "@/assets/rtp-logo.png";
 import VALFEX from "@/assets/valfex-logo.png";
+import BAREON from "@/assets/bareon-logo.png";
 import Navbar from "@/components/header/index.vue";
 import { generateOstatkaWord } from "@/utils/useOstatkaGenerator.js";
 import skladAdir from "@/assets/skladAdir.svg";
@@ -108,6 +112,7 @@ import Sklad2 from "@/assets/sklad2.png";
 // sklad adir
 import { allDataRTPAdir } from "@/constants/data/sklad-adir/data-rtp";
 import { allDataValfexAdir } from "@/constants/data/sklad-adir/data-valfex";
+import {allDataBareonAdir} from "@/constants/data/sklad-adir/data-bareon.js";
 // sklad 1
 import { allDataRTPSklad1 } from "@/constants/data/sklad1/data-rtp";
 import { allDataValfexSklad1 } from "@/constants/data/sklad1/data-valfex";
@@ -129,7 +134,7 @@ const sklads = [
 
 // Har bir sklad uchun brend ma'lumotlari
 const allData = {
-  skladAdir: { RTP: allDataRTPAdir, VALFEX: allDataValfexAdir },
+  skladAdir: { RTP: allDataRTPAdir, VALFEX: allDataValfexAdir ,BAREON: allDataBareonAdir },
   sklad1: { RTP: allDataRTPSklad1, VALFEX: allDataValfexSklad1 },
   sklad2: { RTP: allDataRTPSklad2, VALFEX: allDataValfexSklad2 },
 };
@@ -152,7 +157,7 @@ const currentSklad = computed(
 );
 
 const brandName = computed(() =>
-  selectedBrand.value === "RTP" ? "RTP Rostirplast" : "Valfex"
+  selectedBrand.value === "RTP" ? "RTP Rostirplast" : "Valfex" , "BAREON"
 );
 
 // Tanlangan sklad + brend bo'yicha ma'lumot
