@@ -1,7 +1,8 @@
 <script setup>
 import RTP from "@/assets/rtp-logo.png";
 import VALFEX from "@/assets/valfex-logo.png";
-import Navbar from "@/components/header/index.vue"
+import BAREON from "@/assets/bareon-logo.png";
+import Navbar from "@/components/header/index.vue";
 
 const propsDate = {
   title: "Склад адир",
@@ -20,7 +21,7 @@ const propsDate = {
       <img :src="VALFEX" alt="Valfex logo">
       </router-link>
       <router-link to="/sklad-adir/bareon">
-      <img :src="RTP" alt="Bareon logo">
+      <img :src="BAREON" alt="Bareon logo">
       </router-link>
     </nav>
     <router-view></router-view>

@@ -5,6 +5,9 @@ import mentalaplast from "@/assets/productImgs/rtp/metalaplastRTP.webp"
 ///   test boshlanishi 
 import trubaRtp from "@/assets/productImgs/rtp/trubaPPRPN25.webp";
 import trubaPPRPN20 from "@/assets/productImgs/rtp/trubaPPRPN20.webp";
+import trubaPN20Bareon from "@/assets/productImgs/bareon/trubaPN20Bareon.jpg"
+import trubaPN25Bareon from "@/assets/productImgs/bareon/trubaPN25Bareon.jpg"
+
 
 // mufta ppr rtp
 import muftaPPR from "@/assets/productImgs/rtp/muftaPPR.webp";
@@ -127,7 +130,7 @@ export const dataBareonAdir = [
   // ═══════════════════════════════════════════════════════════
   {
     id: "Труба PPR 20х3,4 (PN 20) 4м белый BAREON",
-    img: trubaPPRPN20,
+    img: trubaPN20Bareon,
     name: "Труба PPR 20х3,4 (PN 20) 4м белый BAREON",
     brand: "BAREON",
     quantity: "100/4м",
@@ -141,7 +144,7 @@ export const dataBareonAdir = [
   },
   {
     id: "Труба PPR 25x4,2 (PN 20) 4м белый BAREON",
-    img: trubaPPRPN20,
+    img: trubaPN20Bareon,
     name: "Труба PPR 25x4,2 (PN 20) 4м белый BAREON",
     brand: "BAREON",
     quantity: "100/4м",
@@ -155,7 +158,7 @@ export const dataBareonAdir = [
   },
   {
     id: "Труба PPR 32x5,4 (PN 20) 4м белый BAREON",
-    img: trubaPPRPN20,
+    img: trubaPN20Bareon,
     name: "Труба PPR 32x5,4 (PN 20) 4м белый BAREON",
     brand: "BAREON",
     quantity: "60/4м",
@@ -211,7 +214,7 @@ export const dataBareonAdir = [
   },
   {
     id: "Труба PPR GF\\PPR 20x3,4 (PN 25) 4м белый BAREON",
-    img: trubaRtp,
+    img: trubaPN25Bareon,
     name: "Труба PPR GF\\PPR 20x3,4 (PN 25) 4м белый BAREON",
     brand: "BAREON",
     quantity: "100/4м",
@@ -225,7 +228,7 @@ export const dataBareonAdir = [
   },
   {
     id: "Труба PPR GF\\PPR 25x4,2 (PN 25) 4м белый BAREON",
-    img: trubaRtp,
+    img: trubaPN25Bareon,
     name: "Труба PPR GF\\PPR 25x4,2 (PN 25) 4м белый BAREON",
     brand: "BAREON",
     quantity: "100/4м",
@@ -239,7 +242,7 @@ export const dataBareonAdir = [
   },
   { 
     id: "Труба PPR GF\\PPR 32x5,4 (PN 25) 4м белый BAREON",
-    img: trubaRtp,
+    img: trubaPN25Bareon,
     name: "Труба PPR GF\\PPR 32x5,4 (PN 25) 4м белый BAREON",
     brand: "BAREON",
     quantity: "60/4м",
