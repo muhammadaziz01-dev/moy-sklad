@@ -28,11 +28,11 @@ const pushRouter = (link) => {
   </div>
 
 <!-- Boss uchun  -->
-  <!-- <div  v-if="userRole === 'boss'" >
+  <div  v-if="userRole === 'boss'" >
     <Navbar :props="propsDate" />
-    <ChartAgents :agents="dataSklad" />
+    <ChartSklads :sklads="dataSklad" />
     
-  </div> -->
+  </div>
 </template>
 
 <style lang="scss" scoped src="./style.scss"></style>
